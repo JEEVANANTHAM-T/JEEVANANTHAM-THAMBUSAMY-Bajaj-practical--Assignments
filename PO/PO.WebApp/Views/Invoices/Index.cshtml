@@ -1,0 +1,46 @@
+﻿@model List<Invoice>
+
+@{
+    ViewData["Title"] = "Invoice List!";
+}
+
+@if (Model != null && Model.Count > 0)
+{
+    <h1>@ViewData["PageTitle"]</h1>
+    <hr />
+
+    <table class="table table-hover table-striped">
+        <thead>
+            <tr>
+                <th>Invoice Id</th>
+                <th>Invoice Number</th>
+                <th>Invoice Date</th>
+                <th>Due Date</th>
+                <th>Tax Amount</th>
+                <th>Total Amount</th>
+                <th>Is Paid</th>
+                <th>Order Id</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var invoice in Model)
+            {
+                <tr>
+                    <td>@invoice.Id</td>
+                    <td>@invoice.InvoiceNumber</td>
+                    <td>@invoice.InvoiceDate</td>
+                    <td>@invoice.DueDate</td>
+                    <td>@invoice.TaxAmount</td>
+                    <td>@invoice.TotalAmount</td>
+                    <td>@invoice.IsPaid</td>
+                    <td>@invoice.OrderId</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <h3 class="text-danger">@ViewData["ErrorMessage"]</h3>
+}

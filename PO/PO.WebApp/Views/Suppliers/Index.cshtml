@@ -1,0 +1,42 @@
+﻿@model List<Supplier>
+
+@{
+    ViewData["Title"] = "Supplier List!";
+}
+
+@if (Model != null && Model.Count > 0)
+{
+    <h1>@ViewData["PageTitle"]</h1>
+    <hr />
+
+    <table class="table table-hover table-striped">
+        <thead>
+            <tr>
+                <th>Supplier Id</th>
+                <th>Name</th>
+                <th>Address</th>
+                <th>City</th>
+                <th>Email</th>
+                <th>Phone</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var supplier in Model)
+            {
+                <tr>
+                    <td>@supplier.Id</td>
+                    <td>@supplier.Name</td>
+                    <td>@supplier.Address</td>
+                    <td>@supplier.City</td>
+                    <td>@supplier.Email</td>
+                    <td>@supplier.Phone</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <h3 class="text-danger">@ViewData["ErrorMessage"]</h3>
+}

@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "J:\\Bajaj cdac nov 2026\\WebAPI\\Bajaj.Corporate\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{999064EE-3F78-EB38-DD9B-CFD38B5714F9}|Bajaj.corporate.Events.Application\\Bajaj.corporate.Events.Application.csproj|j:\\bajaj cdac nov 2026\\webapi\\bajaj.corporate\\bajaj.corporate.events.application\\models\\createuserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{999064EE-3F78-EB38-DD9B-CFD38B5714F9}|Bajaj.corporate.Events.Application\\Bajaj.corporate.Events.Application.csproj|solutionrelative:bajaj.corporate.events.application\\models\\createuserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1A171A-332C-61C3-5B06-5F4BC71FFF63}|Bajaj.corporate.Events.Api\\Bajaj.corporate.Events.Api.csproj|j:\\bajaj cdac nov 2026\\webapi\\bajaj.corporate\\bajaj.corporate.events.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5D1A171A-332C-61C3-5B06-5F4BC71FFF63}|Bajaj.corporate.Events.Api\\Bajaj.corporate.Events.Api.csproj|solutionrelative:bajaj.corporate.events.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1A171A-332C-61C3-5B06-5F4BC71FFF63}|Bajaj.corporate.Events.Api\\Bajaj.corporate.Events.Api.csproj|j:\\bajaj cdac nov 2026\\webapi\\bajaj.corporate\\bajaj.corporate.events.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1A171A-332C-61C3-5B06-5F4BC71FFF63}|Bajaj.corporate.Events.Api\\Bajaj.corporate.Events.Api.csproj|solutionrelative:bajaj.corporate.events.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D1A171A-332C-61C3-5B06-5F4BC71FFF63}|Bajaj.corporate.Events.Api\\Bajaj.corporate.Events.Api.csproj|j:\\bajaj cdac nov 2026\\webapi\\bajaj.corporate\\bajaj.corporate.events.api\\controllers\\v1\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D1A171A-332C-61C3-5B06-5F4BC71FFF63}|Bajaj.corporate.Events.Api\\Bajaj.corporate.Events.Api.csproj|solutionrelative:bajaj.corporate.events.api\\controllers\\v1\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B00AC30-18E0-4196-928D-F758DEF06386}|Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj|j:\\bajaj cdac nov 2026\\webapi\\bajaj.corporate\\bajaj.reverse.proxy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B00AC30-18E0-4196-928D-F758DEF06386}|Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj|solutionrelative:bajaj.reverse.proxy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B00AC30-18E0-4196-928D-F758DEF06386}|Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj|j:\\bajaj cdac nov 2026\\webapi\\bajaj.corporate\\bajaj.reverse.proxy\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6B00AC30-18E0-4196-928D-F758DEF06386}|Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj|solutionrelative:bajaj.reverse.proxy\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B00AC30-18E0-4196-928D-F758DEF06386}|Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj|j:\\bajaj cdac nov 2026\\webapi\\bajaj.corporate\\bajaj.reverse.proxy\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6B00AC30-18E0-4196-928D-F758DEF06386}|Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj|solutionrelative:bajaj.reverse.proxy\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateUserRequest.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\WebAPI\\Bajaj.Corporate\\Bajaj.corporate.Events.Application\\Models\\CreateUserRequest.cs",
+              "RelativeDocumentMoniker": "Bajaj.corporate.Events.Application\\Models\\CreateUserRequest.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\WebAPI\\Bajaj.Corporate\\Bajaj.corporate.Events.Application\\Models\\CreateUserRequest.cs",
+              "RelativeToolTip": "Bajaj.corporate.Events.Application\\Models\\CreateUserRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T02:57:27.963Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\WebAPI\\Bajaj.Corporate\\Bajaj.corporate.Events.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Bajaj.corporate.Events.Api\\Properties\\launchSettings.json",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\WebAPI\\Bajaj.Corporate\\Bajaj.corporate.Events.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Bajaj.corporate.Events.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-30T12:22:48.315Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\WebAPI\\Bajaj.Corporate\\Bajaj.corporate.Events.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Bajaj.corporate.Events.Api\\Program.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\WebAPI\\Bajaj.Corporate\\Bajaj.corporate.Events.Api\\Program.cs",
+              "RelativeToolTip": "Bajaj.corporate.Events.Api\\Program.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T12:03:07.286Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\WebAPI\\Bajaj.Corporate\\Bajaj.corporate.Events.Api\\Controllers\\V1\\RolesController.cs",
+              "RelativeDocumentMoniker": "Bajaj.corporate.Events.Api\\Controllers\\V1\\RolesController.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\WebAPI\\Bajaj.Corporate\\Bajaj.corporate.Events.Api\\Controllers\\V1\\RolesController.cs",
+              "RelativeToolTip": "Bajaj.corporate.Events.Api\\Controllers\\V1\\RolesController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T10:37:51.261Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\WebAPI\\Bajaj.Corporate\\Bajaj.Reverse.Proxy\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Bajaj.Reverse.Proxy\\Properties\\launchSettings.json",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\WebAPI\\Bajaj.Corporate\\Bajaj.Reverse.Proxy\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Bajaj.Reverse.Proxy\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-30T10:32:52.873Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\WebAPI\\Bajaj.Corporate\\Bajaj.Reverse.Proxy\\appsettings.json",
+              "RelativeDocumentMoniker": "Bajaj.Reverse.Proxy\\appsettings.json",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\WebAPI\\Bajaj.Corporate\\Bajaj.Reverse.Proxy\\appsettings.json",
+              "RelativeToolTip": "Bajaj.Reverse.Proxy\\appsettings.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswBEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-30T10:32:24.422Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\WebAPI\\Bajaj.Corporate\\Bajaj.Reverse.Proxy\\Program.cs",
+              "RelativeDocumentMoniker": "Bajaj.Reverse.Proxy\\Program.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\WebAPI\\Bajaj.Corporate\\Bajaj.Reverse.Proxy\\Program.cs",
+              "RelativeToolTip": "Bajaj.Reverse.Proxy\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T10:22:44.082Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1115,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

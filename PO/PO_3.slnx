@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="PO.Application/PO.Application.csproj" />
+    <Project Path="PO.DAL/PO.DAL.csproj" />
+    <Project Path="PO.Entities/PO.Entities.csproj" />
+    <Project Path="PO.Repository/PO.Repository.csproj" />
+    <Project Path="PO.UI_1/PO.UI_1.csproj" />
+    <Project Path="PO.WebApp/PO.WebApp.csproj" />
+  </Folder>
+  <Folder Name="/test/" />
+</Solution>

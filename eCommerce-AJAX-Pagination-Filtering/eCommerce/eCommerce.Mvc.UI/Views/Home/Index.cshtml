@@ -1,0 +1,395 @@
+﻿@using eCommerce.Domain
+
+@{
+    ViewData["Title"] = "Home";
+
+    var categories =
+        ViewBag.Categories as List<Category>
+        ?? new List<Category>();
+
+    var products =
+        ViewBag.FeaturedProducts as List<Product>
+        ?? new List<Product>();
+}
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="home-hero">
+
+    <div class="hero-content">
+
+        <span class="hero-tag">
+            ✦ THE NEW SEASON COLLECTION
+        </span>
+        <h5>  @Context.Session.Id</h5>
+        <h1>
+            STEP INTO<br />
+            <span>YOUR STYLE.</span>
+          
+        </h1>
+
+        <p>
+            Discover footwear that defines your personality.
+            From everyday comfort to extraordinary style,
+            find your perfect pair.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a asp-area="Products"
+               asp-controller="Home"
+               asp-action="Index"
+               class="hero-btn primary-btn">
+
+                Shop Collection <span>→</span>
+
+            </a>
+
+            <a href="#categories"
+               class="hero-btn secondary-btn">
+
+                Explore Categories
+
+            </a>
+
+        </div>
+
+        <div class="hero-trust">
+
+            <div>
+                <strong>100%</strong>
+                <small>Quality Products</small>
+            </div>
+
+            <div>
+                <strong>Premium</strong>
+                <small>Brands</small>
+            </div>
+
+            <div>
+                <strong>Easy</strong>
+                <small>Shopping</small>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="hero-image-wrapper">
+
+        <div class="hero-image-circle"></div>
+
+        <img src="~/Images/nike_soc_m_1.jpeg"
+             alt="Premium Sports Shoes"
+             class="hero-product-image" />
+
+        <div class="floating-label">
+
+            <span>✦</span>
+
+            <div>
+                <strong>Move With Style</strong>
+                <small>Discover your next favourite</small>
+            </div>
+
+        </div>
+
+        <div class="hero-small-text">
+            STYLE / COMFORT / PERFORMANCE
+        </div>
+
+    </div>
+
+    <div class="hero-decoration"></div>
+
+</section>
+
+
+<!-- ================= BENEFITS SECTION ================= -->
+
+<section class="benefits-section">
+
+    <div class="benefit-item">
+
+        <span class="benefit-icon">🚚</span>
+
+        <div>
+            <h5>Free Delivery</h5>
+            <p>On eligible orders</p>
+        </div>
+
+    </div>
+
+    <div class="benefit-item">
+
+        <span class="benefit-icon">🛡️</span>
+
+        <div>
+            <h5>Secure Shopping</h5>
+            <p>Safe shopping experience</p>
+        </div>
+
+    </div>
+
+    <div class="benefit-item">
+
+        <span class="benefit-icon">↩️</span>
+
+        <div>
+            <h5>Easy Returns</h5>
+            <p>Hassle-free returns</p>
+        </div>
+
+    </div>
+
+    <div class="benefit-item">
+
+        <span class="benefit-icon">⭐</span>
+
+        <div>
+            <h5>Quality Products</h5>
+            <p>Style meets comfort</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CATEGORY SECTION ================= -->
+
+<section class="shop-category-section" id="categories">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="section-kicker">EXPLORE OUR WORLD</span>
+
+            <h2>
+                Shop By <span>Category.</span>
+            </h2>
+
+            <p>
+                Find the perfect footwear for every occasion.
+            </p>
+        </div>
+
+        <a asp-area="Category"
+           asp-controller="Home"
+           asp-action="Index"
+           class="view-all-link">
+
+            View All Categories →
+
+        </a>
+
+    </div>
+
+
+    <div class="home-category-grid">
+
+        @foreach (var category in categories)
+        {
+            var isSports = category.CategoryName
+                .Contains("sport",
+                    StringComparison.OrdinalIgnoreCase);
+
+            var categoryImage = isSports
+                ? "~/Images/nike_soc_m_1.jpeg"
+                : "~/Images/bata_b_m_1.jpg";
+
+            <a asp-area="Products"
+               asp-controller="Home"
+               asp-action="CatWiseProducts"
+               asp-route-id="@category.CategoryId"
+               class="home-category-card">
+
+                <img src="@Url.Content(categoryImage)"
+                     alt="@category.CategoryName" />
+
+                <div class="category-overlay">
+
+                    <span>EXPLORE COLLECTION</span>
+
+                    <h3>@category.CategoryName</h3>
+
+                    <p>@category.Description</p>
+
+                    <span class="category-arrow">↗</span>
+
+                </div>
+
+            </a>
+        }
+
+    </div>
+
+</section>
+
+
+<!-- ================= FEATURED PRODUCTS ================= -->
+
+<section class="featured-section">
+
+    <div class="section-heading">
+
+        <div>
+            <span class="section-kicker">HANDPICKED FOR YOU</span>
+
+            <h2>
+                Trending <span>Products.</span>
+            </h2>
+
+            <p>
+                Discover footwear that everyone is talking about.
+            </p>
+        </div>
+
+        <a asp-area="Products"
+           asp-controller="Home"
+           asp-action="Index"
+           class="view-all-link">
+
+            View All Products →
+
+        </a>
+
+    </div>
+
+
+    @if (products.Any())
+    {
+        <div class="featured-product-grid">
+
+            @foreach (var product in products)
+            {
+                var imagePath = string.IsNullOrWhiteSpace(product.Picture)
+                    ? "~/Images/noimage.png"
+                    : "~/" + product.Picture.TrimStart('/', '~');
+
+                var finalPrice = product.UnitPrice *
+                    (100 - product.Discount) / 100.0;
+
+                <article class="featured-product-card">
+
+                    <div class="product-image-container">
+
+                        @if (product.Discount > 0)
+                        {
+                            <span class="discount-label">
+                                @product.Discount% OFF
+                            </span>
+                        }
+
+                        <img src="@Url.Content(imagePath)"
+                             alt="@product.ProductName"
+                             class="featured-product-image" />
+
+                    </div>
+
+                    <div class="featured-product-details">
+
+                        <span class="product-brand">
+                            @product.ShoeType
+                        </span>
+
+                        <h3>@product.ProductName</h3>
+
+                        <p class="product-description">
+                            @product.Description
+                        </p>
+
+                        <div class="product-price">
+
+                            <strong>
+                                ₹@finalPrice.ToString("N0")
+                            </strong>
+
+                            @if (product.Discount > 0)
+                            {
+                                <del>
+                                    ₹@product.UnitPrice.ToString("N0")
+                                </del>
+                            }
+
+                        </div>
+
+                        <a asp-area="Products"
+                           asp-controller="Home"
+                           asp-action="Details"
+                           asp-route-id="@product.ProductId"
+                           class="product-view-btn">
+
+                            View Details →
+
+                        </a>
+
+                    </div>
+
+                </article>
+            }
+
+        </div>
+    }
+    else
+    {
+        <div class="home-empty-state">
+            <h3>Products coming soon!</h3>
+            <p>We are preparing something special for you.</p>
+        </div>
+    }
+
+</section>
+
+
+<!-- ================= PROMOTIONAL BANNER ================= -->
+
+<section class="promo-banner">
+
+    <div class="promo-content">
+
+        <span>YOUR NEXT FAVOURITE PAIR AWAITS</span>
+
+        <h2>
+            Every Step.<br />
+            Every Moment.<br />
+            <strong>Your Style.</strong>
+        </h2>
+
+        <p>
+            Explore our footwear collection and discover
+            the perfect combination of comfort and confidence.
+        </p>
+
+        <a asp-area="Products"
+           asp-controller="Home"
+           asp-action="Index"
+           class="promo-button">
+
+            Start Shopping →
+
+        </a>
+
+    </div>
+
+    <div class="promo-visual">
+
+        <img src="~/Images/adidas_soc_m_1.jpeg"
+             alt="Adidas Sports Shoes" />
+   
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER BRAND MESSAGE ================= -->
+
+<section class="home-bottom-message">
+
+    <h2>WALK YOUR WAY.</h2>
+
+    <p>
+        Your journey. Your comfort. Your style.
+    </p>
+
+</section>

@@ -1,0 +1,602 @@
+﻿@model eCommerce.Domain.Product
+
+@{
+    ViewData["Title"] = "Product Details";
+
+    var actualPrice = Convert.ToDecimal(Model.UnitPrice);
+
+    var discountPercent = Math.Clamp(
+        Convert.ToDecimal(Model.Discount), 0m, 100m);
+
+    var sellingPrice = actualPrice *
+        (100m - discountPercent) / 100m;
+
+    var savings = actualPrice - sellingPrice;
+
+    var imagePath = string.IsNullOrWhiteSpace(Model.Picture)
+        ? Url.Content("~/Images/noimage.png")
+        : Url.Content("~/" + Model.Picture.TrimStart('/', '~'));
+
+    var isAvailable = Model.Quantity > 0;
+
+    // Maximum order quantity: 10 or available stock, whichever is smaller.
+    var maxQuantity = Math.Min(Model.Quantity, 10);
+}
+
+<section class="product-details-page">
+
+    <!-- ERROR MESSAGE FROM FILTER -->
+    @if (TempData["ErrorMessage"] is string errorMessage)
+    {
+        <div class="alert alert-warning alert-dismissible fade show"
+             role="alert">
+
+            <strong>Stock Alert!</strong>
+            @errorMessage
+
+            <button type="button"
+                    class="btn-close"
+                    data-bs-dismiss="alert"
+                    aria-label="Close">
+            </button>
+        </div>
+    }
+
+    <!-- BREADCRUMB -->
+    <div class="product-breadcrumb">
+
+        <a asp-area=""
+           asp-controller="Home"
+           asp-action="Index">
+            Home
+        </a>
+
+        <span>/</span>
+
+        <a asp-area="Products"
+           asp-controller="Home"
+           asp-action="Index">
+            Products
+        </a>
+
+        <span>/</span>
+
+        <span>@Model.ProductName</span>
+
+    </div>
+
+    <!-- MAIN PRODUCT DETAILS -->
+    <div class="product-details-container">
+
+        <!-- LEFT: PRODUCT IMAGE -->
+        <div class="product-gallery">
+
+            <div class="product-main-image">
+
+                @if (discountPercent > 0)
+                {
+                    <div class="product-discount-badge">
+                        @discountPercent.ToString("0")% OFF
+                    </div>
+                }
+
+                <div class="product-image-background"></div>
+
+                <img src="@imagePath"
+                     alt="@Model.ProductName"
+                     class="product-detail-image" />
+
+                <div class="image-caption">
+                    PREMIUM FOOTWEAR COLLECTION
+                </div>
+
+            </div>
+
+            <div class="product-image-note">
+
+                <span>✦</span>
+
+                <p>
+                    Designed for comfort. Made for performance.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT: PRODUCT INFORMATION -->
+        <div class="product-information">
+
+            <span class="product-collection-label">
+                ECOMMERCE / PREMIUM COLLECTION
+            </span>
+
+            <h1 class="detail-product-name">
+                @Model.ProductName
+            </h1>
+
+            <!-- PRODUCT RATING -->
+            <div class="default-product-rating">
+
+                <span class="rating-stars">
+                    ★★★★<span class="half-star">★</span>
+                </span>
+
+                <strong>4.5</strong>
+
+                <span class="rating-out-of">/ 5</span>
+
+                <span class="rating-label">Excellent</span>
+
+            </div>
+
+            <div class="product-type">
+
+                <span>@Model.ShoeType</span>
+
+                <span class="type-divider">•</span>
+
+                <span>Premium Footwear</span>
+
+            </div>
+
+            <!-- STOCK AVAILABILITY -->
+            <div class="product-stock-row">
+
+                <span class="stock-indicator @(isAvailable ? "in-stock" : "out-stock")">
+
+                    <span class="stock-dot"></span>
+
+                    @(isAvailable ? "In Stock" : "Out of Stock")
+
+                </span>
+
+                @if (isAvailable)
+                {
+                    <span class="stock-quantity">
+                        @Model.Quantity units available
+                    </span>
+                }
+
+            </div>
+
+            <!-- DESCRIPTION -->
+            <div class="product-description-block">
+
+                <h4>Product Description</h4>
+
+                <p>
+                    @Model.Description
+                </p>
+
+            </div>
+
+            <!-- PRICING SECTION -->
+            <div class="product-pricing-card">
+
+                <div class="pricing-heading">
+
+                    <span>EXCLUSIVE OFFER</span>
+
+                    @if (discountPercent > 0)
+                    {
+                        <span class="pricing-discount-badge">
+                            SAVE @discountPercent.ToString("0")%
+                        </span>
+                    }
+
+                </div>
+
+                <div class="selling-price-row">
+
+                    <span class="currency-symbol">₹</span>
+
+                    <span class="selling-price">
+                        @sellingPrice.ToString("N0")
+                    </span>
+
+                </div>
+
+                <div class="actual-price-row">
+
+                    <span>Actual Price:</span>
+
+                    <del>
+                        ₹@actualPrice.ToString("N0")
+                    </del>
+
+                </div>
+
+                <div class="discount-details">
+
+                    <div>
+
+                        <span>Discount</span>
+
+                        <strong class="discount-value">
+                            @discountPercent.ToString("0.##")%
+                        </strong>
+
+                    </div>
+
+                    <div>
+
+                        <span>You Save</span>
+
+                        <strong class="savings-value">
+                            ₹@savings.ToString("N0")
+                        </strong>
+
+                    </div>
+
+                </div>
+
+                <div class="price-final-note">
+
+                    <span>✦</span>
+
+                    Best value for your style.
+
+                </div>
+
+            </div>
+
+            <!-- QUANTITY SELECTOR -->
+            <div class="purchase-section">
+
+                <label class="quantity-label"
+                       for="productQuantity">
+                    Quantity
+                </label>
+
+                <div class="quantity-selector">
+
+                    <button type="button"
+                            class="quantity-btn"
+                            id="decreaseQuantity"
+                            aria-label="Decrease quantity"
+                            disabled="@(!isAvailable)">
+                        −
+                    </button>
+
+                    <input type="number"
+                           id="productQuantity"
+                           value="1"
+                           min="1"
+                           max="@maxQuantity"
+                           readonly />
+
+                    <button type="button"
+                            class="quantity-btn"
+                            id="increaseQuantity"
+                            aria-label="Increase quantity"
+                            disabled="@(!isAvailable)">
+                        +
+                    </button>
+
+                </div>
+
+                @if (isAvailable)
+                {
+                    <small class="text-muted">
+                        Maximum order quantity: @maxQuantity
+                    </small>
+                }
+
+            </div>
+
+            <!-- ACTION BUTTONS -->
+            <div class="product-action-buttons">
+
+                @if (isAvailable)
+                {
+                    <form asp-area="Carts"
+                          asp-controller="Home"
+                          asp-action="AddToCart"
+                          method="get"
+                          id="addToCartForm">
+
+                        <!-- PRODUCT ID -->
+                        <input type="hidden"
+                               name="productId"
+                               value="@Model.ProductId" />
+
+                        <!-- SELECTED QUANTITY -->
+                        <input type="hidden"
+                               name="quantity"
+                               id="selectedQuantity"
+                               value="1" />
+
+                        <button type="submit"
+                                class="add-cart-button">
+
+                            <span>🛒</span>
+
+                            ADD TO CART
+
+                        </button>
+
+                    </form>
+                }
+                else
+                {
+                    <button type="button"
+                            class="add-cart-button"
+                            disabled>
+
+                        <span>🛒</span>
+
+                        OUT OF STOCK
+
+                    </button>
+                }
+
+                <a asp-area="Products"
+                   asp-controller="Home"
+                   asp-action="Index"
+                   class="continue-shopping-button">
+
+                    Continue Shopping
+
+                </a>
+
+            </div>
+
+            <!-- PRODUCT BENEFITS -->
+            <div class="product-benefits">
+
+                <div class="detail-benefit">
+
+                    <span>🚚</span>
+
+                    <div>
+                        <strong>Delivery</strong>
+                        <small>Delivery options at checkout</small>
+                    </div>
+
+                </div>
+
+                <div class="detail-benefit">
+
+                    <span>🔒</span>
+
+                    <div>
+                        <strong>Secure Shopping</strong>
+                        <small>Shop with confidence</small>
+                    </div>
+
+                </div>
+
+                <div class="detail-benefit">
+
+                    <span>↩️</span>
+
+                    <div>
+                        <strong>Easy Returns</strong>
+                        <small>Subject to store policy</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- RELATED BRAND MESSAGE -->
+<section class="product-bottom-banner">
+
+    <span>YOUR STYLE. YOUR JOURNEY.</span>
+
+    <h2>
+        MAKE EVERY STEP
+        <strong>COUNT.</strong>
+    </h2>
+
+    <p>
+        Discover the perfect combination of comfort and style.
+    </p>
+
+</section>
+
+@section Scripts {
+
+    <!-- QUANTITY SELECTOR SCRIPT -->
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const decreaseButton =
+                document.getElementById("decreaseQuantity");
+
+            const increaseButton =
+                document.getElementById("increaseQuantity");
+
+            const quantityInput =
+                document.getElementById("productQuantity");
+
+            const selectedQuantityInput =
+                document.getElementById("selectedQuantity");
+
+            const addToCartForm =
+                document.getElementById("addToCartForm");
+
+            if (
+                decreaseButton instanceof HTMLButtonElement &&
+                increaseButton instanceof HTMLButtonElement &&
+                quantityInput instanceof HTMLInputElement &&
+                selectedQuantityInput instanceof HTMLInputElement
+            ) {
+
+                const maxQuantity =
+                    parseInt(quantityInput.max) || 1;
+
+                // Update hidden quantity before submitting the form.
+                function updateSelectedQuantity() {
+
+                    selectedQuantityInput.value =
+                        quantityInput.value;
+
+                }
+
+                // Decrease quantity
+                decreaseButton.addEventListener("click", function () {
+
+                    const currentQuantity =
+                        parseInt(quantityInput.value) || 1;
+
+                    if (currentQuantity > 1) {
+
+                        quantityInput.value =
+                            String(currentQuantity - 1);
+
+                        updateSelectedQuantity();
+
+                    }
+
+                });
+
+                // Increase quantity
+                increaseButton.addEventListener("click", function () {
+
+                    const currentQuantity =
+                        parseInt(quantityInput.value) || 1;
+
+                    if (currentQuantity < maxQuantity) {
+
+                        quantityInput.value =
+                            String(currentQuantity + 1);
+
+                        updateSelectedQuantity();
+
+                    }
+
+                });
+
+                // Synchronize quantity when form is submitted.
+                if (addToCartForm instanceof HTMLFormElement) {
+
+                    addToCartForm.addEventListener("submit", function () {
+
+                        updateSelectedQuantity();
+
+                    });
+
+                }
+
+            }
+
+        });
+
+    </script>
+
+    <!-- PRODUCT LOCATION TRACKING SCRIPT -->
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            // Current product ID from the Razor model.
+            const productId = @Model.ProductId;
+
+            // Check whether browser supports Geolocation.
+            if (!navigator.geolocation) {
+
+                console.log(
+                    "Geolocation is not supported by this browser."
+                );
+
+                return;
+            }
+
+            // Ask the customer for location permission.
+            navigator.geolocation.getCurrentPosition(
+
+                async function (position) {
+
+                    const latitude = position.coords.latitude;
+                    const longitude = position.coords.longitude;
+                    const altitude = position.coords.altitude;
+
+                    // Current product details URL.
+                    const productUrl = window.location.pathname;
+
+                    console.log("Product ID:", productId);
+                    console.log("Latitude:", latitude);
+                    console.log("Longitude:", longitude);
+                    console.log("Altitude:", altitude);
+
+                    try {
+
+                        const response = await fetch(
+                            "/location/track",
+                            {
+                                method: "POST",
+
+                                headers: {
+                                    "Content-Type": "application/json"
+                                },
+
+                                body: JSON.stringify({
+                                    productId: productId,
+                                    latitude: latitude,
+                                    longitude: longitude,
+                                    altitude: altitude,
+                                    productUrl: productUrl
+                                })
+                            }
+                        );
+
+                        if (response.ok) {
+
+                            console.log(
+                                "Product location recorded successfully."
+                            );
+
+                        }
+                        else {
+
+                            console.error(
+                                "Failed to record product location:",
+                                response.status,
+                                await response.text()
+                            );
+
+                        }
+
+                    }
+                    catch (error) {
+
+                        console.error(
+                            "Location tracking error:",
+                            error
+                        );
+
+                    }
+
+                },
+
+                function (error) {
+
+                    console.log(
+                        "Location permission denied or unavailable:",
+                        error.message
+                    );
+
+                },
+
+                {
+                    enableHighAccuracy: true,
+                    timeout: 10000,
+                    maximumAge: 60000
+                }
+
+            );
+
+        });
+
+    </script>
+
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Bajaj.corporate.Events.Api\\Bajaj.corporate.Events.Api.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

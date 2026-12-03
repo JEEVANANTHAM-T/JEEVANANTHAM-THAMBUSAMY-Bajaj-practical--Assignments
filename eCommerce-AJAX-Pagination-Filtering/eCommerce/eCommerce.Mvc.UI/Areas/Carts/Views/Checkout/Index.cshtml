@@ -1,0 +1,111 @@
+﻿@model eCommerce.Domain.ViewModels.CheckoutViewModel
+
+@{
+    ViewData["Title"] = "Secure Checkout";
+}
+
+<div class="container py-5">
+    <div class="card shadow-sm mx-auto" style="max-width: 600px;">
+        <div class="card-body text-center p-5">
+
+            <h2 class="mb-3">Secure Checkout</h2>
+
+            <p class="text-muted">
+                Complete your payment securely using Razorpay.
+            </p>
+
+            <hr />
+
+            <h4 class="mb-2">Order Amount</h4>
+
+            <h2 class="text-success mb-4">
+                ₹@Model.DisplayAmount
+            </h2>
+
+            <button type="button"
+                    id="payButton"
+                    class="btn btn-primary btn-lg w-100">
+                Pay Now
+            </button>
+
+            <p class="text-muted mt-3 small">
+                <i class="bi bi-shield-lock"></i>
+                Secure payment powered by Razorpay
+            </p>
+
+        </div>
+    </div>
+</div>
+
+<form id="verificationForm"
+      asp-area="Carts"
+      asp-controller="Checkout"
+      asp-action="Verify"
+      method="post">
+
+    @Html.AntiForgeryToken()
+
+    <input type="hidden"
+           name="CustomerOrderId"
+           value="@Model.CustomerOrderId" />
+
+    <input type="hidden"
+           name="RazorpayOrderId"
+           id="razorpayOrderId" />
+
+    <input type="hidden"
+           name="RazorpayPaymentId"
+           id="razorpayPaymentId" />
+
+    <input type="hidden"
+           name="RazorpaySignature"
+           id="razorpaySignature" />
+
+</form>
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+<script>
+    document.getElementById("payButton").addEventListener("click", function () {
+
+        const options = {
+            key: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.RazorpayKeyId)),
+
+            amount: @Model.AmountInPaise,
+
+            currency: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.Currency)),
+
+            name: "eCommerce Store",
+
+            description: "Customer Order Payment",
+
+            order_id: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.RazorpayOrderId)),
+
+            handler: function (response) {
+
+                document.getElementById("razorpayOrderId").value =
+                    response.razorpay_order_id;
+
+                document.getElementById("razorpayPaymentId").value =
+                    response.razorpay_payment_id;
+
+                document.getElementById("razorpaySignature").value =
+                    response.razorpay_signature;
+
+                document.getElementById("verificationForm").submit();
+            },
+
+            theme: {
+                color: "#2563eb"
+            }
+        };
+
+        const razorpay = new Razorpay(options);
+
+        razorpay.on("payment.failed", function (response) {
+            alert("Payment failed: " + response.error.description);
+        });
+
+        razorpay.open();
+    });
+</script>

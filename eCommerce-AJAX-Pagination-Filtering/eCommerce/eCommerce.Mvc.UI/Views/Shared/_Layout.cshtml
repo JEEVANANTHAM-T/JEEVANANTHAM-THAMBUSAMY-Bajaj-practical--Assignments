@@ -1,0 +1,341 @@
+﻿@using Microsoft.AspNetCore.Identity
+@using eCommerce.Mvc.UI.Data
+@using Microsoft.AspNetCore.Identity
+
+@inject SignInManager<ApplicationUser> SignInManager
+@inject UserManager<ApplicationUser> UserManager
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8" />
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"] - eCommerce.Mvc.UI</title>
+
+    <script type="importmap"></script>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet"
+          href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+
+    <!-- Main Website CSS -->
+    <link rel="stylesheet"
+          href="~/css/site.css"
+          asp-append-version="true" />
+
+    <!-- Home Page CSS -->
+    <link rel="stylesheet"
+          href="~/css/home.css"
+          asp-append-version="true" />
+
+    <!-- Razor Generated CSS -->
+    <link rel="stylesheet"
+          href="~/eCommerce.Mvc.UI.styles.css"
+          asp-append-version="true" />
+
+    <link rel="stylesheet"
+          href="~/css/product-details.css"
+          asp-append-version="true" />
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+
+    <link rel="stylesheet" href="~/css/home.css" asp-append-version="true" />
+
+    <link rel="stylesheet" href="~/css/product-details.css" asp-append-version="true" />
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="~/css/cart.css" asp-append-version="true" />
+</head>
+
+<body>
+
+    <!-- =====================================
+         NAVIGATION BAR
+    ====================================== -->
+
+    <header>
+
+        <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom shadow-sm">
+
+            <div class="container-fluid px-4">
+
+                <!-- BRAND LOGO -->
+
+                <a class="navbar-brand fw-bold"
+                   asp-area=""
+                   asp-controller="Home"
+                   asp-action="Index">
+
+                    <span class="brand-icon">✦</span>
+
+                    eCommerce<span class="brand-highlight">.</span>
+
+                </a>
+
+
+                <!-- MOBILE MENU BUTTON -->
+
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#mainNavbar"
+                        aria-controls="mainNavbar"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+
+                <!-- NAVIGATION LINKS -->
+
+                <div class="collapse navbar-collapse"
+                     id="mainNavbar">
+
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+
+                        <!-- HOME -->
+
+                        <li class="nav-item">
+
+                            <a class="nav-link"
+                               asp-area=""
+                               asp-controller="Home"
+                               asp-action="Index">
+
+                                Home
+
+                            </a>
+
+                        </li>
+
+
+                       
+
+                        <!-- PRODUCTS -->
+
+                        <li class="nav-item">
+
+                            <a class="nav-link"
+                               asp-area="Products"
+                               asp-controller="Home"
+                               asp-action="Index">
+
+                                Products
+
+                            </a>
+
+                        </li>
+                        @if (SignInManager.IsSignedIn(User) && User.IsInRole("Admin"))
+                            {
+                            <!-- CUSTOMERS -->
+
+                            <li class="nav-item">
+
+                                <a class="nav-link"
+                                   asp-area="Customers"
+                                   asp-controller="Home"
+                                   asp-action="Index">
+
+                                    Customers
+
+                                </a>
+
+                            </li>
+
+                            }
+
+                      
+
+
+                        <!-- PRIVACY -->
+
+                        <li class="nav-item">
+
+                            <a class="nav-link"
+                               asp-area=""
+                               asp-controller="Home"
+                               asp-action="Privacy">
+
+                                Privacy
+
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+                </div>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+                    <ul class="navbar-nav ">
+                        <li class="nav-item">
+                            <partial name="_LoginPartial.cshtml" />
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =====================================
+         MAIN CONTENT
+    ====================================== -->
+
+    <main role="main">
+
+        @RenderBody()
+
+    </main>
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="row gy-4">
+
+                <!-- BRAND -->
+
+                <div class="col-md-4">
+
+                    <h4 class="footer-brand">
+
+                        ✦ eCommerce.
+
+                    </h4>
+
+                    <p>
+                        Discover footwear that defines your personality.
+                        Comfort, quality and style in every step.
+                    </p>
+
+                </div>
+
+
+                <!-- QUICK LINKS -->
+
+                <div class="col-md-4">
+
+                    <h5>Quick Links</h5>
+
+                    <ul class="footer-links">
+
+                        <li>
+                            <a asp-area=""
+                               asp-controller="Home"
+                               asp-action="Index">
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a asp-area="Category"
+                               asp-controller="Home"
+                               asp-action="Index">
+                                Categories
+                            </a>
+                        </li>
+
+                        <li>
+                            <a asp-area="Products"
+                               asp-controller="Home"
+                               asp-action="Index">
+                                Products
+                            </a>
+                        </li>
+
+                        <li>
+                            <a asp-area="Customers"
+                               asp-controller="Home"
+                               asp-action="Index">
+                                Customers
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- CUSTOMER SUPPORT -->
+
+                <div class="col-md-4">
+
+                    <h5>Customer Support</h5>
+
+                    <ul class="footer-links">
+
+                        <li>
+                            <a asp-area=""
+                               asp-controller="Home"
+                               asp-action="Privacy">
+                                Privacy Policy
+                            </a>
+                        </li>
+
+                        <li>
+                            Quality Products
+                        </li>
+
+                        <li>
+                            Shopping Experience
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+
+            <!-- COPYRIGHT -->
+
+            <div class="footer-bottom">
+
+                <p>
+                    &copy; @DateTime.Now.Year - eCommerce.Mvc.UI.
+                    All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================
+         JAVASCRIPT
+    ====================================== -->
+    <!-- jQuery -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="~/js/site.js"
+            asp-append-version="true"></script>
+
+    <!-- Individual Razor View Scripts -->
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+
+</html>

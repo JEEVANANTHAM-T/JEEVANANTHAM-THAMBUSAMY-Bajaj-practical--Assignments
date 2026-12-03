@@ -1,0 +1,48 @@
+﻿@model List<Order>
+
+@{
+    ViewData["Title"] = "Order List!";
+}
+
+@if (Model != null && Model.Count > 0)
+{
+    <h1>@ViewData["PageTitle"]</h1>
+    <hr />
+
+    <table class="table table-hover table-striped">
+        <thead>
+            <tr>
+                <th>Order Id</th>
+                <th>Order Date</th>
+                <th>Required Date</th>
+                <th>Shipped Date</th>
+                <th>Ship Address</th>
+                <th>Ship City</th>
+                <th>Customer Id</th>
+                <th>Employee Id</th>
+                <th>Shipper Id</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var order in Model)
+            {
+                <tr>
+                    <td>@order.Id</td>
+                    <td>@order.OrderDate</td>
+                    <td>@order.RequiredDate</td>
+                    <td>@order.ShippedDate</td>
+                    <td>@order.ShipAddress</td>
+                    <td>@order.ShipCity</td>
+                    <td>@order.CustomerId</td>
+                    <td>@order.EmployeeId</td>
+                    <td>@order.ShipperId</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <h3 class="text-danger">@ViewData["ErrorMessage"]</h3>
+}

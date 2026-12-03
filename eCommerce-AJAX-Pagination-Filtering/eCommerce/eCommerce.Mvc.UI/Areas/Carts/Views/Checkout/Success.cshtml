@@ -1,0 +1,89 @@
+﻿@model eCommerce.Domain.ViewModels.OrderReceiptViewModel
+
+@{
+    ViewData["Title"] = "Payment Successful";
+}
+
+<div class="container py-5">
+    <div class="card shadow-sm mx-auto"
+         style="max-width: 700px;">
+
+        <div class="card-body p-5 text-center">
+
+            <h1 class="text-success mb-3">
+                <i class="bi bi-check-circle-fill"></i>
+                Payment Successful!
+            </h1>
+
+            <p class="text-muted">
+                Thank you for your purchase.
+                Your order has been confirmed.
+            </p>
+
+            <hr />
+
+            <div class="text-start">
+                <h5>Order Details</h5>
+
+                <p>
+                    <strong>Order Number:</strong>
+                    @Model.OrderNumber
+                </p>
+
+                <p>
+                    <strong>Payment ID:</strong>
+                    @Model.RazorpayPaymentId
+                </p>
+
+                <p>
+                    <strong>Subtotal:</strong>
+                    @Model.Currency @Model.Subtotal
+                </p>
+
+                <p>
+                    <strong>Discount:</strong>
+                    @Model.Currency @Model.DiscountAmount
+                </p>
+
+                <h4 class="text-success">
+                    Total: @Model.Currency @Model.TotalAmount
+                </h4>
+            </div>
+
+            <hr />
+
+            <h5 class="text-start">Purchased Products</h5>
+
+            @foreach (var item in Model.Items)
+            {
+                <div class="d-flex justify-content-between border-bottom py-2">
+                    <div class="text-start">
+                        <strong>@item.ProductName</strong>
+                        <div class="text-muted small">
+                            Quantity: @item.Quantity |
+                            Size: @item.Size
+                        </div>
+                    </div>
+
+                    <strong>
+                        @Model.Currency @item.LineTotal
+                    </strong>
+                </div>
+            }
+            <a asp-area="Carts"
+               asp-controller="Checkout"
+               asp-action="DownloadInvoice"
+               class="btn btn-success mt-4 me-2">
+                <i class="bi bi-file-earmark-pdf"></i>
+                Download Invoice (PDF)
+            </a>
+            <a asp-area=""
+               asp-controller="Home"
+               asp-action="Index"
+               class="btn btn-primary mt-4">
+                Continue Shopping
+            </a>
+
+        </div>
+    </div>
+</div>

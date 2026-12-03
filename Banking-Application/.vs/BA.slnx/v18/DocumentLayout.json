@@ -1,0 +1,615 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8BDE679-B0FF-7F92-EA43-9905BAFB7411}|BA.Repository\\BA.Repository.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.repository\\commonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8BDE679-B0FF-7F92-EA43-9905BAFB7411}|BA.Repository\\BA.Repository.csproj|solutionrelative:ba.repository\\commonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7F2E213-5736-D4F2-7371-63C0055F72B8}|BA.Application\\BA.Application.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.application\\interfaces\\icustomerrepository.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7F2E213-5736-D4F2-7371-63C0055F72B8}|BA.Application\\BA.Application.csproj|solutionrelative:ba.application\\interfaces\\icustomerrepository.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7F2E213-5736-D4F2-7371-63C0055F72B8}|BA.Application\\BA.Application.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.application\\service\\customerservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7F2E213-5736-D4F2-7371-63C0055F72B8}|BA.Application\\BA.Application.csproj|solutionrelative:ba.application\\service\\customerservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB407E77-1907-D166-5F54-BAAE4FA568AA}|BA.DAL\\BA.DAL.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.dal\\configurations\\accountconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB407E77-1907-D166-5F54-BAAE4FA568AA}|BA.DAL\\BA.DAL.csproj|solutionrelative:ba.dal\\configurations\\accountconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB407E77-1907-D166-5F54-BAAE4FA568AA}|BA.DAL\\BA.DAL.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.dal\\bankdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB407E77-1907-D166-5F54-BAAE4FA568AA}|BA.DAL\\BA.DAL.csproj|solutionrelative:ba.dal\\bankdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\controllers\\transactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\controllers\\transactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8BDE679-B0FF-7F92-EA43-9905BAFB7411}|BA.Repository\\BA.Repository.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.repository\\repositoryextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8BDE679-B0FF-7F92-EA43-9905BAFB7411}|BA.Repository\\BA.Repository.csproj|solutionrelative:ba.repository\\repositoryextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\views\\employees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\views\\employees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\views\\nominees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\views\\nominees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\controllers\\nomineescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\controllers\\nomineescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\views\\cards\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\views\\cards\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\controllers\\cardscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\controllers\\cardscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\views\\loanpayments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\views\\loanpayments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\controllers\\loanpaymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\controllers\\loanpaymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\views\\loans\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\views\\loans\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\controllers\\loanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\controllers\\loanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\controllers\\beneficiariescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\controllers\\beneficiariescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\views\\beneficiaries\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\views\\beneficiaries\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\views\\transactiontypes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\views\\transactiontypes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\controllers\\transactiontypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\controllers\\transactiontypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\views\\transactions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\views\\transactions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\views\\accounttypes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\views\\accounttypes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\controllers\\accounttypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\controllers\\accounttypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\views\\accounts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\views\\accounts\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\views\\branches\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\views\\branches\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\controllers\\branchescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\controllers\\branchescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|j:\\bajaj cdac nov 2026\\mvc\\ba\\ba.webapp.ui_1\\views\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2D7DDD75-068A-AD15-55C0-24CE3123B38C}|BA.WebApp.UI_1\\BA.WebApp.UI_1.csproj|solutionrelative:ba.webapp.ui_1\\views\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 279,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\appsettings.json",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\appsettings.json",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\appsettings.json",
+              "RelativeToolTip": "BA.WebApp.UI_1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-22T14:21:20.901Z",
+              "IsPinned": true,
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Views\\_ViewImports.cshtml",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-22T14:21:35.44Z",
+              "IsPinned": true,
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerServices.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.Application\\Service\\CustomerServices.cs",
+              "RelativeDocumentMoniker": "BA.Application\\Service\\CustomerServices.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.Application\\Service\\CustomerServices.cs",
+              "RelativeToolTip": "BA.Application\\Service\\CustomerServices.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:50:43.92Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CommonRepository.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.Repository\\CommonRepository.cs",
+              "RelativeDocumentMoniker": "BA.Repository\\CommonRepository.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.Repository\\CommonRepository.cs",
+              "RelativeToolTip": "BA.Repository\\CommonRepository.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:50:17.46Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ICustomerRepository.cs.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.Application\\Interfaces\\ICustomerRepository.cs.cs",
+              "RelativeDocumentMoniker": "BA.Application\\Interfaces\\ICustomerRepository.cs.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.Application\\Interfaces\\ICustomerRepository.cs.cs",
+              "RelativeToolTip": "BA.Application\\Interfaces\\ICustomerRepository.cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:50:02.673Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountConfiguration.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.DAL\\Configurations\\AccountConfiguration.cs",
+              "RelativeDocumentMoniker": "BA.DAL\\Configurations\\AccountConfiguration.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.DAL\\Configurations\\AccountConfiguration.cs",
+              "RelativeToolTip": "BA.DAL\\Configurations\\AccountConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T04:14:50.879Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Program.cs",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Program.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Program.cs",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T14:21:17.931Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BankDbContext.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.DAL\\BankDbContext.cs",
+              "RelativeDocumentMoniker": "BA.DAL\\BankDbContext.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.DAL\\BankDbContext.cs",
+              "RelativeToolTip": "BA.DAL\\BankDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T14:23:49.559Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TransactionsController.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\TransactionsController.cs",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Controllers\\TransactionsController.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\TransactionsController.cs",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Controllers\\TransactionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T14:08:47.042Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Controllers\\CustomersController.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T14:03:51.468Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RepositoryExtensions.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.Repository\\RepositoryExtensions.cs",
+              "RelativeDocumentMoniker": "BA.Repository\\RepositoryExtensions.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.Repository\\RepositoryExtensions.cs",
+              "RelativeToolTip": "BA.Repository\\RepositoryExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T14:25:38.959Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Controllers\\HomeController.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:28:43.734Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\Employees\\Index.cshtml",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Views\\Employees\\Index.cshtml",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\Employees\\Index.cshtml",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Views\\Employees\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-22T14:16:43.957Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\Nominees\\Index.cshtml",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Views\\Nominees\\Index.cshtml",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\Nominees\\Index.cshtml",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Views\\Nominees\\Index.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-22T14:21:02.989Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\Cards\\Index.cshtml",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Views\\Cards\\Index.cshtml",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\Cards\\Index.cshtml",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Views\\Cards\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-22T14:20:45.189Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\LoanPayments\\Index.cshtml",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Views\\LoanPayments\\Index.cshtml",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\LoanPayments\\Index.cshtml",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Views\\LoanPayments\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-22T14:20:27.006Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\Loans\\Index.cshtml",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Views\\Loans\\Index.cshtml",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\Loans\\Index.cshtml",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Views\\Loans\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-22T14:19:48.259Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "NomineesController.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\NomineesController.cs",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Controllers\\NomineesController.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\NomineesController.cs",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Controllers\\NomineesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T14:10:32.899Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "BeneficiariesController.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\BeneficiariesController.cs",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Controllers\\BeneficiariesController.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\BeneficiariesController.cs",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Controllers\\BeneficiariesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T14:09:25.152Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CardsController.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\CardsController.cs",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Controllers\\CardsController.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\CardsController.cs",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Controllers\\CardsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T14:10:14.574Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\Beneficiaries\\Index.cshtml",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Views\\Beneficiaries\\Index.cshtml",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\Beneficiaries\\Index.cshtml",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Views\\Beneficiaries\\Index.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-22T14:19:27.64Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoanPaymentsController.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\LoanPaymentsController.cs",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Controllers\\LoanPaymentsController.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\LoanPaymentsController.cs",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Controllers\\LoanPaymentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T14:09:58.748Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\TransactionTypes\\Index.cshtml",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Views\\TransactionTypes\\Index.cshtml",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\TransactionTypes\\Index.cshtml",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Views\\TransactionTypes\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-22T14:19:05.607Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoansController.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\LoansController.cs",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Controllers\\LoansController.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\LoansController.cs",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Controllers\\LoansController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T14:09:43.007Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\Transactions\\Index.cshtml",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Views\\Transactions\\Index.cshtml",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\Transactions\\Index.cshtml",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Views\\Transactions\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-22T14:18:40.465Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\AccountTypes\\Index.cshtml",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Views\\AccountTypes\\Index.cshtml",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\AccountTypes\\Index.cshtml",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Views\\AccountTypes\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-22T14:18:05.724Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\Accounts\\Index.cshtml",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Views\\Accounts\\Index.cshtml",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\Accounts\\Index.cshtml",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Views\\Accounts\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-22T14:17:42.533Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TransactionTypesController.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\TransactionTypesController.cs",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Controllers\\TransactionTypesController.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\TransactionTypesController.cs",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Controllers\\TransactionTypesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T14:09:04.699Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\Branches\\Index.cshtml",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Views\\Branches\\Index.cshtml",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\Branches\\Index.cshtml",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Views\\Branches\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-22T14:17:12.779Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AccountTypesController.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\AccountTypesController.cs",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Controllers\\AccountTypesController.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\AccountTypesController.cs",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Controllers\\AccountTypesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T14:08:23.879Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Controllers\\EmployeesController.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T14:06:41.881Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AccountsController.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\AccountsController.cs",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Controllers\\AccountsController.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\AccountsController.cs",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Controllers\\AccountsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T14:08:05.441Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\Customers\\Index.cshtml",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Views\\Customers\\Index.cshtml",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Views\\Customers\\Index.cshtml",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Views\\Customers\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-22T14:04:13.088Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "BranchesController.cs",
+              "DocumentMoniker": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\BranchesController.cs",
+              "RelativeDocumentMoniker": "BA.WebApp.UI_1\\Controllers\\BranchesController.cs",
+              "ToolTip": "J:\\Bajaj cdac nov 2026\\MVC\\BA\\BA.WebApp.UI_1\\Controllers\\BranchesController.cs",
+              "RelativeToolTip": "BA.WebApp.UI_1\\Controllers\\BranchesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T14:07:47.772Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 121,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

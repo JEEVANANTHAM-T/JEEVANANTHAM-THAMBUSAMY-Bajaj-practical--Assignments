@@ -1,0 +1,80 @@
+@Host = http://localhost:5187
+
+### URL segment versioning
+GET {{Host}}/api/v1.0/Organizations
+Accept: application/json
+
+### Query string versioning
+GET {{Host}}/api/Organizations?api-version=1.0
+Accept: application/json
+
+### Header versioning
+GET {{Host}}/api/Organizations
+Accept: application/json
+X-Api-Version: 1.0
+
+### Create Organization
+POST {{Host}}/api/v1.0/Organizations
+Content-Type: application/json
+
+{
+  "name": "Bajaj Corporate",
+  "domain": "bajaj.com",
+  "logoUrl": null
+}
+
+### Departments with pagination and sorting
+GET {{Host}}/api/v1.0/Departments/paged?pageNumber=1&pageSize=10&sortBy=Name&sortDirection=asc
+Accept: application/json
+
+### Employees with pagination and sorting
+GET {{Host}}/api/v1.0/Employees/paged?pageNumber=1&pageSize=10&sortBy=FullName&sortDirection=desc
+Accept: application/json
+
+### Events with pagination and sorting
+GET {{Host}}/api/v1.0/Events/paged?pageNumber=1&pageSize=10&sortBy=StartDateTime&sortDirection=asc
+Accept: application/json
+
+### Create Department (replace OrganizationId)
+POST {{Host}}/api/v1.0/Departments
+Content-Type: application/json
+
+{
+  "organizationId": 1,
+  "name": "Engineering",
+  "code": "ENG"
+}
+
+### Create Role
+POST {{Host}}/api/v1.0/Roles
+Content-Type: application/json
+
+{
+  "roleName": "Organizer",
+  "description": "Can create and manage events"
+}
+
+### Create User (replace RoleId)
+POST {{Host}}/api/v1.0/Users
+Content-Type: application/json
+
+{
+  "userName": "organizer01",
+  "password": "ChangeThisPassword!",
+  "roleId": 1
+}
+
+### Create Employee (UserId must be unique; role is on User, not Employee)
+POST {{Host}}/api/v1.0/Employees
+Content-Type: application/json
+
+{
+  "organizationId": 1,
+  "departmentId": 1,
+  "userId": 1,
+  "employeeCode": "BJ001",
+  "fullName": "Jeeva Thambusamy",
+  "email": "jeeva@bajaj.com",
+  "designation": "Software Engineer",
+  "isActive": true
+}

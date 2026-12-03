@@ -1,0 +1,249 @@
+﻿@model List<eCommerce.Domain.Category>
+
+@{
+    ViewData["Title"] = "Explore Categories";
+
+    var categories = Model ?? new List<eCommerce.Domain.Category>();
+}
+
+<section class="category-page">
+
+    <!-- HERO SECTION -->
+
+    <div class="category-hero">
+
+        <span class="category-eyebrow">
+            <span class="eyebrow-icon">✦</span>
+            BROWSE COLLECTIONS
+        </span>
+
+        <h1>
+            Find Your <span>Perfect Fit.</span>
+        </h1>
+
+        <p>
+            Explore our collections and discover the right style for every step.
+        </p>
+
+        <div class="hero-underline"></div>
+
+    </div>
+
+
+    @if (categories.Count > 0)
+    {
+        <!-- CATEGORY TOOLBAR -->
+
+        <div class="category-toolbar">
+
+            <div>
+
+                <h2>Our Categories</h2>
+
+                <p>
+                    <strong>@categories.Count</strong>
+                    collections to explore
+                </p>
+
+            </div>
+
+
+            <!-- SEARCH -->
+
+            <div class="category-search">
+
+                <span>⌕</span>
+
+                <input type="search"
+                       id="categorySearch"
+                       placeholder="Search categories..."
+                       aria-label="Search categories" />
+
+            </div>
+
+        </div>
+
+
+        <!-- CATEGORY CARDS -->
+
+        <div class="category-grid" id="categoryGrid">
+
+            @foreach (var category in categories)
+            {
+                var isSports = category.CategoryName.Contains(
+                    "sport",
+                    StringComparison.OrdinalIgnoreCase
+                );
+
+                <article class="category-card @(isSports ? "sports-card" : "classic-card")"
+                         data-search="@($"{category.CategoryName} {category.Description} {category.CategoryId}".ToLowerInvariant())">
+
+                    <!-- IMAGE / ILLUSTRATION SECTION -->
+
+                    <div class="category-visual">
+
+                        <span class="category-number">
+                            @category.CategoryId.ToString("00")
+                        </span>
+
+                        <div class="visual-orbit orbit-one"></div>
+
+                        <div class="visual-orbit orbit-two"></div>
+
+                        <div class="category-illustration">
+                            @(isSports ? "👟" : "👞")
+                        </div>
+
+                        <span class="visual-caption">
+                            STEP INTO STYLE
+                        </span>
+
+                    </div>
+
+
+                    <!-- CATEGORY DETAILS -->
+
+                    <div class="category-card-content">
+
+                        <span class="category-kicker">
+                            COLLECTION · @category.CategoryId.ToString("00")
+                        </span>
+
+                        <h3>
+                            @category.CategoryName
+                        </h3>
+
+                        <p>
+                            @category.Description
+                        </p>
+
+
+                        <!-- PRODUCTS NAVIGATION -->
+
+                        <a class="category-action"
+                           asp-area="Products"
+                           asp-controller="Home"
+                           asp-action="CatWiseProducts"
+                           asp-route-id="@category.CategoryId">
+
+                            <span>View Products</span>
+
+                            <span class="action-arrow">→</span>
+
+                        </a>
+
+                    </div>
+
+                </article>
+            }
+
+        </div>
+
+
+        <!-- NO SEARCH RESULTS -->
+
+        <div class="category-empty" id="categoryEmpty" hidden>
+
+            <span>⌕</span>
+
+            <h3>No categories found</h3>
+
+            <p>Try another search term.</p>
+
+        </div>
+
+    }
+    else
+    {
+        <!-- NO DATABASE RECORDS -->
+
+        <div class="category-empty category-no-data">
+
+            <span>✦</span>
+
+            <h3>No categories available yet</h3>
+
+            <p>Please check back later.</p>
+
+        </div>
+    }
+
+</section>
+
+
+<!-- SEARCH FUNCTIONALITY -->
+@section Scripts {
+
+    <script>
+
+        (() => {
+
+            // Get search input
+            const searchInput =
+                document.getElementById('categorySearch');
+
+            // Get all category cards
+            const cards =
+                document.querySelectorAll('.category-card');
+
+            // Get empty result section
+            const emptyState =
+                document.getElementById('categoryEmpty');
+
+
+            // Check whether search input is actually an input element
+            if (!(searchInput instanceof HTMLInputElement)) {
+                return;
+            }
+
+
+            // Search event
+            searchInput.addEventListener('input', () => {
+
+                const query =
+                    searchInput.value.trim().toLowerCase();
+
+                let visibleCount = 0;
+
+
+                // Loop through category cards
+                cards.forEach(card => {
+
+                    // Ensure card is an HTML element
+                    if (!(card instanceof HTMLElement)) {
+                        return;
+                    }
+
+                    // Read category search data
+                    const searchText =
+                        card.dataset.search ?? '';
+
+                    // Check search match
+                    const matches =
+                        searchText.includes(query);
+
+                    // Show or hide category card
+                    card.hidden = !matches;
+
+                    if (matches) {
+                        visibleCount++;
+                    }
+
+                });
+
+
+                // Display empty result message
+                if (emptyState instanceof HTMLElement) {
+
+                    emptyState.hidden =
+                        visibleCount !== 0;
+
+                }
+
+            });
+
+        })();
+
+    </script>
+
+}

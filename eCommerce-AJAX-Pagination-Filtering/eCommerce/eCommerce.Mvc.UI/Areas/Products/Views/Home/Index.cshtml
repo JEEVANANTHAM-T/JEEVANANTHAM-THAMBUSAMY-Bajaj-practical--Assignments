@@ -1,0 +1,83 @@
+﻿@using eCommerce.Domain
+@{
+    ViewData["Title"] = "Products List!";
+    var categories = ViewBag.Categories as List<Category> ?? new List<Category>();
+    var selectedCategoryId = ViewBag.SelectedCategoryId ?? 0;
+}
+
+<div class="container py-4" id="productsPage"
+     data-products-url="@Url.Action("GetProducts", "Home", new { area = "Products" })"
+     data-details-url="@Url.Action("Details", "Home", new { area = "Products" })"
+     data-cart-url="@Url.Action("AddToCart", "Home", new { area = "Carts" })">
+    <div class="text-center mb-4">
+        <h1>@ViewBag.PageTitle</h1>
+        <p class="text-muted">Find the products you are looking for.</p>
+    </div>
+
+    <div class="card shadow-sm border-0 mb-4">
+        <div class="card-body">
+            <div class="row g-3 align-items-end">
+                <div class="col-md-3">
+                    <label for="searchTerm" class="form-label">Search products</label>
+                    <input type="search" id="searchTerm" class="form-control" placeholder="Product name or description" />
+                </div>
+                <div class="col-md-2">
+                    <label for="categoryId" class="form-label">Category</label>
+                    <select id="categoryId" class="form-select">
+                        <option value="0">All categories</option>
+                        @foreach (var category in categories)
+                        {
+                            <option value="@category.CategoryId" selected="@(selectedCategoryId == category.CategoryId)">@category.CategoryName</option>
+                        }
+                    </select>
+                </div>
+                <div class="col-md-2">
+                    <label for="minPrice" class="form-label">Min price (₹)</label>
+                    <input type="number" min="0" step="0.01" id="minPrice" class="form-control" placeholder="Minimum" />
+                </div>
+                <div class="col-md-2">
+                    <label for="maxPrice" class="form-label">Max price (₹)</label>
+                    <input type="number" min="0" step="0.01" id="maxPrice" class="form-control" placeholder="Maximum" />
+                </div>
+                <div class="col-md-2">
+                    <label for="sortOrder" class="form-label">Sort by</label>
+                    <select id="sortOrder" class="form-select">
+                        <option value="default">Default</option>
+                        <option value="price_asc">Price: Low to high</option>
+                        <option value="price_desc">Price: High to low</option>
+                        <option value="name_asc">Name: A to Z</option>
+                    </select>
+                </div>
+                <div class="col-md-1 d-grid">
+                    <button type="button" id="clearFilters" class="btn btn-outline-secondary">Clear</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap gap-2">
+        <span id="resultCount" class="text-muted" aria-live="polite">Loading products...</span>
+        <div class="d-flex align-items-center gap-2">
+            <label for="pageSize" class="form-label mb-0">Show</label>
+            <select id="pageSize" class="form-select form-select-sm" style="width: auto">
+                <option value="8" selected>8</option>
+                <option value="12">12</option>
+                <option value="20">20</option>
+            </select>
+        </div>
+    </div>
+
+    <div id="loadingMessage" class="text-center py-5" style="display:none">
+        <div class="spinner-border text-primary" role="status"><span class="visually-hidden">Loading...</span></div>
+        <p class="mt-2">Loading products...</p>
+    </div>
+    <div id="productList" class="row g-4"></div>
+    <div id="emptyMessage" class="alert alert-info text-center" style="display:none">No products found. Try changing your filters.</div>
+    <nav class="mt-4" aria-label="Product pagination">
+        <ul id="pagination" class="pagination justify-content-center flex-wrap"></ul>
+    </nav>
+</div>
+
+@section Scripts {
+    <script src="~/js/products.js" asp-append-version="true"></script>
+}

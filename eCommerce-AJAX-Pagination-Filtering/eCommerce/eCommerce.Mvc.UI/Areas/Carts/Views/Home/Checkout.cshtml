@@ -1,0 +1,209 @@
+﻿@model eCommerce.Domain.ViewModels.CheckoutViewModel
+
+@{
+    ViewData["Title"] = "Secure Checkout";
+}
+
+<div class="cart-page">
+    <div class="container py-5">
+
+        <div class="cart-heading mb-4">
+            <div>
+                <span class="cart-label">FINAL STEP</span>
+                <h1>Order Review</h1>
+                <p>Review your products and payment amount.</p>
+            </div>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- ORDER DETAILS -->
+            <div class="col-lg-8">
+
+                <div class="cart-products">
+
+                    <h4 class="fw-bold mb-4">Payment Details</h4>
+
+                    <div class="text-center py-4">
+
+                        <div class="mb-3">
+                            <i class="bi bi-shield-check text-success"
+                               style="font-size: 45px;"></i>
+                        </div>
+
+                        <h5>Secure Razorpay Checkout</h5>
+
+                        <p class="text-muted">
+                            Your payment is processed securely through Razorpay.
+                        </p>
+
+                        <p>
+                            <strong>Order ID:</strong>
+                            @Model.CustomerOrderId
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="mt-4">
+                    <a asp-area="Carts"
+                       asp-controller="Home"
+                       asp-action="YourCart"
+                       class="btn btn-outline-secondary">
+                        ← Back to Cart
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- PAYMENT SUMMARY -->
+            <div class="col-lg-4">
+
+                <div class="order-summary">
+
+                    <div class="summary-heading">
+                        <h3>Payment Summary</h3>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Order Number</span>
+                        <strong>@Model.CustomerOrderId</strong>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Payment Currency</span>
+                        <strong>@Model.Currency</strong>
+                    </div>
+
+                    <hr />
+
+                    <div class="summary-total">
+                        <span>Final Amount</span>
+                        <strong>
+                            ₹@Model.DisplayAmount.ToString("N2")
+                        </strong>
+                    </div>
+
+                    <div class="delivery-message">
+                        <i class="bi bi-check-circle"></i>
+                        Your order total has been calculated successfully.
+                    </div>
+
+                    <!-- RAZORPAY PAYMENT BUTTON -->
+                    <button type="button"
+                            id="payButton"
+                            class="checkout-btn">
+                        <i class="bi bi-lock-fill me-2"></i>
+                        Pay ₹@Model.DisplayAmount.ToString("N2")
+                    </button>
+
+                    <div class="secure-checkout">
+                        <i class="bi bi-shield-check"></i>
+                        Secure Checkout Powered by Razorpay
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+<!-- PAYMENT VERIFICATION FORM -->
+<form id="verificationForm"
+      asp-area="Carts"
+      asp-controller="Checkout"
+      asp-action="Verify"
+      method="post">
+
+    @Html.AntiForgeryToken()
+
+    <input type="hidden"
+           name="CustomerOrderId"
+           value="@Model.CustomerOrderId" />
+
+    <input type="hidden"
+           name="RazorpayOrderId"
+           id="razorpayOrderId" />
+
+    <input type="hidden"
+           name="RazorpayPaymentId"
+           id="razorpayPaymentId" />
+
+    <input type="hidden"
+           name="RazorpaySignature"
+           id="razorpaySignature" />
+
+</form>
+
+<!-- RAZORPAY CHECKOUT SCRIPT -->
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+<script>
+
+    document.getElementById("payButton").addEventListener("click", function () {
+
+        const options = {
+
+            key: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.RazorpayKeyId)),
+
+            amount: @Model.AmountInPaise,
+
+            currency: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.Currency)),
+
+            name: "eCommerce Store",
+
+            description: "Customer Order Payment",
+
+            order_id: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.RazorpayOrderId)),
+
+            prefill: {
+                name: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.CustomerName)),
+                email: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.CustomerEmail)),
+                contact: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.CustomerPhone))
+            },
+
+            handler: function (response) {
+
+                document.getElementById("razorpayOrderId").value =
+                    response.razorpay_order_id;
+
+                document.getElementById("razorpayPaymentId").value =
+                    response.razorpay_payment_id;
+
+                document.getElementById("razorpaySignature").value =
+                    response.razorpay_signature;
+
+                document.getElementById("verificationForm").submit();
+            },
+
+            modal: {
+                ondismiss: function () {
+                    console.log("Razorpay payment window closed.");
+                }
+            },
+
+            theme: {
+                color: "#6938d3"
+            }
+        };
+
+        const razorpay = new Razorpay(options);
+
+        razorpay.on("payment.failed", function (response) {
+
+            alert(
+                "Payment failed: " +
+                response.error.description
+            );
+
+        });
+
+        razorpay.open();
+
+    });
+
+</script>

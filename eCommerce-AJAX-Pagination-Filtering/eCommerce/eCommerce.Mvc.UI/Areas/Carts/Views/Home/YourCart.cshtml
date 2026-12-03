@@ -1,0 +1,373 @@
+﻿@model IEnumerable<eCommerce.Domain.ViewModels.YourCartVm>
+
+@{
+    ViewData["Title"] = "My Shopping Cart";
+
+    var items = Model?.ToList() ?? new List<eCommerce.Domain.ViewModels.YourCartVm>();
+
+    double subTotal = items.Sum(x => x.SubTotal);
+    double discount = items.Sum(x => x.DiscountAmount);
+    double finalTotal = subTotal - discount;
+}
+
+<link rel="stylesheet" href="~/css/cart.css" asp-append-version="true" />
+
+<div class="cart-page">
+
+    <div class="container py-5">
+
+        <!-- HEADER -->
+
+        <div class="cart-heading mb-4">
+            <div>
+                <span class="cart-label">YOUR SHOPPING BAG</span>
+                <h1>Shopping Cart</h1>
+                <p>Review your items and get ready to step out in style.</p>
+            </div>
+
+            <div class="cart-count">
+                <i class="bi bi-bag"></i>
+                @items.Count @(items.Count == 1 ? "Item" : "Items")
+            </div>
+        </div>
+
+        @if (items.Any())
+        {
+            <div class="row g-4">
+
+                <!-- LEFT: PRODUCT LIST -->
+
+                <div class="col-lg-8">
+
+                    <div class="cart-products">
+
+                        <div class="products-header">
+                            <span>PRODUCT DETAILS</span>
+                            <span>PRICE</span>
+                        </div>
+
+                        @foreach (var item in items)
+                        {
+                            <div class="cart-product">
+
+                           
+                                <!-- IMAGE -->
+                                @{
+                                    var imagePath = string.IsNullOrWhiteSpace(item.Picture)
+                                        ? Url.Content("~/Images/noimage.png")
+                                        : Url.Content("~/" + item.Picture.TrimStart('/', '~'));
+                                }
+
+                                <div class="product-image">
+                                    <img src="@imagePath"
+                                         alt="@item.ProductName"
+                                         onerror="this.onerror=null;this.src='@Url.Content("~/Images/noimage.png")';" />
+                                </div>
+
+                                <!-- PRODUCT INFORMATION -->
+
+                                <div class="product-information">
+
+                                    <span class="product-category">
+                                        @item.CategoryName
+                                    </span>
+
+                                    <h3>@item.ProductName</h3>
+
+                                    <!-- DEFAULT PRODUCT RATING -->
+
+                                    <div class="default-product-rating cart-rating">
+                                        <span class="rating-stars">★★★★<span class="half-star">★</span></span>
+                                        <strong>4.5</strong>
+                                        <span class="rating-out-of">/ 5</span>
+                                    </div>
+
+                                    <div class="product-meta">
+                                        <span>Size: <strong>@item.Size</strong></span>
+                                        <span>Discount: <strong>@item.Discount%</strong></span>
+                                    </div>
+
+                                    <div class="price-information">
+
+                                        <span class="old-price">
+                                            ₹@item.Price.ToString("N2")
+                                        </span>
+
+                                        <span class="new-price">
+                                            ₹@((item.Price * (1 - item.Discount / 100.0)).ToString("N2"))
+                                        </span>
+
+                                    </div>
+
+                                    <!-- QUANTITY AND DELETE -->
+
+                                    <div class="product-actions">
+
+                                        <form asp-area="Carts"
+                                              asp-controller="Home"
+                                              asp-action="UpdateQuantity"
+                                              method="post"
+                                              class="quantity-form">
+
+                                            @Html.AntiForgeryToken()
+
+                                            <input type="hidden"
+                                                   name="cartItemId"
+                                                   value="@item.CartItemId" />
+
+                                            <input type="hidden"
+                                                   name="quantity"
+                                                   value="@(item.Quantity - 1)" />
+
+                                            <button type="submit"
+                                                    class="quantity-btn"
+                                                    aria-label="Decrease quantity">
+                                                −
+                                            </button>
+
+                                        </form>
+
+                                        <span class="quantity-value">
+                                            @item.Quantity
+                                        </span>
+
+                                        <form asp-area="Carts"
+                                              asp-controller="Home"
+                                              asp-action="UpdateQuantity"
+                                              method="post"
+                                              class="quantity-form">
+
+                                            @Html.AntiForgeryToken()
+
+                                            <input type="hidden"
+                                                   name="cartItemId"
+                                                   value="@item.CartItemId" />
+
+                                            <input type="hidden"
+                                                   name="quantity"
+                                                   value="@(item.Quantity + 1)" />
+
+                                            <button type="submit"
+                                                    class="quantity-btn"
+                                                    aria-label="Increase quantity"
+                                                    disabled="@(item.Quantity >= 10)">
+                                                +
+                                            </button>
+
+                                        </form>
+
+                                        <span class="quantity-limit">
+                                            Max 10
+                                        </span>
+
+                                        <form asp-area="Carts"
+                                              asp-controller="Home"
+                                              asp-action="RemoveItem"
+                                              method="post"
+                                              onsubmit="return confirm('Are you sure you want to remove this product?');">
+
+                                            @Html.AntiForgeryToken()
+
+                                            <input type="hidden"
+                                                   name="cartItemId"
+                                                   value="@item.CartItemId" />
+
+                                            <button type="submit"
+                                                    class="remove-btn">
+                                                <i class="bi bi-trash3"></i>
+                                                Remove
+                                            </button>
+
+                                        </form>
+
+                                    </div>
+
+                                </div>
+
+                                <!-- PRODUCT TOTAL -->
+
+                                <div class="product-total">
+
+                                    <strong>
+                                        ₹@item.TotalPrice.ToString("N2")
+                                    </strong>
+
+                                    <small>Item total</small>
+
+                                </div>
+
+                            </div>
+                        }
+
+                    </div>
+
+                    <div class="continue-shopping mt-4">
+
+                        <a asp-area="Products"
+                           asp-controller="Home"
+                           asp-action="Index">
+
+                            <i class="bi bi-arrow-left"></i>
+                            Continue Shopping
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- RIGHT: ORDER SUMMARY -->
+
+                <div class="col-lg-4">
+
+                    <div class="order-summary">
+
+                        <div class="summary-heading">
+                            <h3>Order Summary</h3>
+                            <span>@items.Sum(x => x.Quantity) products</span>
+                        </div>
+
+                        
+                        <!-- INDIVIDUAL PRODUCT AMOUNTS -->
+                        @foreach (var item in items)
+                        {
+                            <div class="summary-row product-summary-row">
+
+                                <span>
+                                    @item.ProductName
+                                    <small class="summary-quantity">
+                                        (Qty: @item.Quantity)
+                                    </small>
+                                </span>
+
+                                <strong>
+                                    ₹@item.SubTotal.ToString("N2")
+                                </strong>
+
+                            </div>
+                        }
+
+                        <hr />
+
+                        <!-- TOTAL DISCOUNT -->
+
+                        <div class="summary-row discount-row">
+                            <span>Total Discount</span>
+                            <strong>
+                                - ₹@discount.ToString("N2")
+                            </strong>
+                        </div>
+
+                        <!-- DELIVERY -->
+
+                        <div class="summary-row">
+                            <span>Delivery Charges</span>
+                            <strong class="free-delivery">FREE</strong>
+                        </div>
+
+                        <hr />
+
+                        <!-- FINAL AMOUNT -->
+
+                        <div class="summary-total">
+                            <span>Total</span>
+                            <strong>
+                                ₹@finalTotal.ToString("N2")
+                            </strong>
+                        </div>
+
+
+                        <div class="summary-row">
+                            <span>Delivery Charges</span>
+                            <strong class="free-delivery">FREE</strong>
+                        </div>
+
+                        <div class="delivery-message">
+                            <i class="bi bi-truck"></i>
+                            Congratulations! You get free delivery.
+                        </div>
+
+                        <hr />
+
+                        <div class="summary-total">
+                            <span>Grand Total</span>
+                            <strong>₹@finalTotal.ToString("N2")</strong>
+                        </div>
+
+                        <p class="tax-note">
+                            Final amount including available product discounts.
+                        </p>
+
+                        <a asp-area="Carts"
+                           asp-controller="Home"
+                           asp-action="Checkout"
+                           class="checkout-btn">
+
+                            Proceed to Checkout
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                        <div class="secure-checkout">
+                            <i class="bi bi-shield-check"></i>
+                            Secure Shopping Experience
+                        </div>
+
+                    </div>
+
+                    <div class="shopping-benefits mt-3">
+
+                        <div>
+                            <i class="bi bi-truck"></i>
+                            <span>Free Delivery</span>
+                        </div>
+
+                        <div>
+                            <i class="bi bi-arrow-repeat"></i>
+                            <span>Easy Returns</span>
+                        </div>
+
+                        <div>
+                            <i class="bi bi-shield-check"></i>
+                            <span>Quality Products</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        }
+        else
+        {
+            <!-- EMPTY CART -->
+
+            <div class="empty-cart">
+
+                <div class="empty-cart-icon">
+                    <i class="bi bi-bag-x"></i>
+                </div>
+
+                <h2>Your Cart is Empty!</h2>
+
+                <p>
+                    Looks like you haven't added anything to your shopping bag yet.
+                    Discover our latest footwear collection.
+                </p>
+
+                <a asp-area="Products"
+                   asp-controller="Home"
+                   asp-action="Index"
+                   class="checkout-btn empty-cart-btn">
+
+                    Explore Products
+                    <i class="bi bi-arrow-right"></i>
+
+                </a>
+
+            </div>
+        }
+
+    </div>
+
+</div>

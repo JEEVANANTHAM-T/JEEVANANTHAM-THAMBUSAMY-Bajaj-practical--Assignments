@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jeeva\\Downloads\\eCommerce-AJAX-Pagination-Filtering\\eCommerce\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C8F117D-1E26-B8CC-E292-1013C0E6E7F2}|eCommerce.Mvc.UI\\eCommerce.Mvc.UI.csproj|c:\\users\\jeeva\\downloads\\ecommerce-ajax-pagination-filtering\\ecommerce\\ecommerce.mvc.ui\\wwwroot\\js\\products.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{2C8F117D-1E26-B8CC-E292-1013C0E6E7F2}|eCommerce.Mvc.UI\\eCommerce.Mvc.UI.csproj|solutionrelative:ecommerce.mvc.ui\\wwwroot\\js\\products.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C8F117D-1E26-B8CC-E292-1013C0E6E7F2}|eCommerce.Mvc.UI\\eCommerce.Mvc.UI.csproj|c:\\users\\jeeva\\downloads\\ecommerce-ajax-pagination-filtering\\ecommerce\\ecommerce.mvc.ui\\areas\\products\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2C8F117D-1E26-B8CC-E292-1013C0E6E7F2}|eCommerce.Mvc.UI\\eCommerce.Mvc.UI.csproj|solutionrelative:ecommerce.mvc.ui\\areas\\products\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "products.js",
+              "DocumentMoniker": "C:\\Users\\jeeva\\Downloads\\eCommerce-AJAX-Pagination-Filtering\\eCommerce\\eCommerce.Mvc.UI\\wwwroot\\js\\products.js",
+              "RelativeDocumentMoniker": "eCommerce.Mvc.UI\\wwwroot\\js\\products.js",
+              "ToolTip": "C:\\Users\\jeeva\\Downloads\\eCommerce-AJAX-Pagination-Filtering\\eCommerce\\eCommerce.Mvc.UI\\wwwroot\\js\\products.js",
+              "RelativeToolTip": "eCommerce.Mvc.UI\\wwwroot\\js\\products.js",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-02T12:03:59.2Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\jeeva\\Downloads\\eCommerce-AJAX-Pagination-Filtering\\eCommerce\\eCommerce.Mvc.UI\\Areas\\Products\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "eCommerce.Mvc.UI\\Areas\\Products\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\jeeva\\Downloads\\eCommerce-AJAX-Pagination-Filtering\\eCommerce\\eCommerce.Mvc.UI\\Areas\\Products\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "eCommerce.Mvc.UI\\Areas\\Products\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAAFEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:03:00.279Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1115,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
