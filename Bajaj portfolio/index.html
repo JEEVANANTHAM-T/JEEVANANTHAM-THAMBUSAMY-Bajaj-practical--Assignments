@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Bajaj Finance Limited — a premium corporate portfolio showcasing financial products including personal loans, business loans, gold loans, and fixed deposits. Educational project."
+    />
+    <title>Bajaj Finance Limited | Corporate Portfolio</title>
+    <meta property="og:title" content="Bajaj Finance Limited | Corporate Portfolio" />
+    <meta
+      property="og:description"
+      content="Explore the financial products and services of Bajaj Finance Limited — personal loans, consumer durable loans, business loans, two-wheeler loans, gold loans, and fixed deposits."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+      <link href="css/animations.css" rel="stylesheet" />
+  </head>
+
+  <body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80" tabindex="0">
+    <div id="pre"><div><b>BAJAJ FINANCE</b><span class="bar"><i></i></span></div></div>
+    <div id="progress" aria-hidden="true"></div><div id="glow" aria-hidden="true"></div><div id="ring" aria-hidden="true"></div>
+    <!-- ===== Navigation Bar ===== -->
+    <nav id="mainNav" class="navbar navbar-expand-lg fixed-top navbar-custom">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="#home">
+          <span class="brand-logo me-2">
+            <i class="bi bi-building-fill"></i>
+          </span>
+          <span class="brand-text">
+            Bajaj <span class="brand-accent">Finance</span>
+          </span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+            <li class="nav-item"><a class="nav-link" href="#why-choose-us">Why Choose Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item ms-lg-3">
+              <a class="btn btn-cta" href="#contact">Apply Now</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ===== Hero Section ===== -->
+    <header id="home" class="hero-section">
+      <div class="hero-overlay"></div>
+      <canvas id="fx" aria-hidden="true"></canvas>
+      <div class="container hero-content">
+        <div class="row align-items-center min-vh-100">
+          <div class="col-lg-7 text-white" data-animate="fade-up">
+            <span class="hero-badge">
+              <i class="bi bi-shield-check"></i> Trusted Financial Partner Since 1987
+            </span>
+            <h1 class="hero-title">
+              Empowering Millions with <span class="text-highlight">Smart Financial Solutions</span>
+            </h1>
+            <p class="hero-type">Built for <span id="typed">personal ambitions</span><i class="caret"></i></p>
+            <p class="hero-description">
+              Bajaj Finance Limited is one of India's leading and most diversified non-banking
+              financial companies (NBFCs), offering a wide range of lending and investment products
+              to individuals, businesses, and retailers across the country.
+            </p>
+            <div class="hero-actions">
+              <a href="#products" class="btn btn-primary-custom btn-lg me-2 mb-2">
+                Explore Products <i class="bi bi-arrow-right ms-1"></i>
+              </a>
+              <a href="#about" class="btn btn-outline-light btn-lg mb-2">
+                Learn More
+              </a>
+            </div>
+            <div class="hero-trust mt-4">
+              <div class="trust-item">
+                <i class="bi bi-award"></i>
+                <span>AAA Rating</span>
+              </div>
+              <div class="trust-item">
+                <i class="bi bi-people"></i>
+                <span>Pan-India Presence</span>
+              </div>
+              <div class="trust-item">
+                <i class="bi bi-clock-history"></i>
+                <span>Quick Approvals</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5 d-none d-lg-block" data-animate="fade-right">
+            <div class="hero-card-stack">
+              <div class="hero-card floating-card">
+                <div class="hero-card-icon">
+                  <i class="bi bi-graph-up-arrow"></i>
+                </div>
+                <h5>Diversified Portfolio</h5>
+                <p>Loans, deposits, and investment products under one roof.</p>
+              </div>
+              <div class="hero-card floating-card-delayed">
+                <div class="hero-card-icon">
+                  <i class="bi bi-phone"></i>
+                </div>
+                <h5>Digital-First</h5>
+                <p>Apply online with minimal documentation and fast processing.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-wave">
+        <svg viewBox="0 0 1440 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0,60 C360,120 1080,0 1440,60 L1440,100 L0,100 Z" fill="var(--color-white)"></path>
+        </svg>
+      </div>
+    </header>
+    <div class="marquee" aria-hidden="true"><div class="track"><span><i class="bi bi-person-check"></i>Personal Loan</span><span><i class="bi bi-tv"></i>Consumer Durable Loan</span><span><i class="bi bi-shop"></i>Business Loan</span><span><i class="bi bi-scooter"></i>Two-Wheeler Loan</span><span><i class="bi bi-gem"></i>Gold Loan</span><span><i class="bi bi-piggy-bank"></i>Fixed Deposit</span></div></div>
+
+    <section class="statement"><div class="container"><p id="stmt">Financial solutions built around people, whether you are planning a purchase, growing a business or saving for tomorrow.</p></div></section>
+
+    <!-- ===== About Section ===== -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6" data-animate="fade-right">
+            <div class="about-image-wrapper">
+              <img
+                src="https://images.pexels.com/photos/38986358/pexels-photo-38986358.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+                alt="Mumbai cityscape representing India's financial landscape"
+                class="img-fluid rounded-4 about-img"
+                loading="lazy"
+              />
+              <div class="about-badge">
+                <div class="about-badge-number">35+</div>
+                <div class="about-badge-label">Years of Trust</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-animate="fade-left">
+            <span class="section-label">About Us</span>
+            <h2 class="section-title">About Bajaj Finance Limited</h2>
+            <p class="section-lead">
+              Bajaj Finance Limited, a subsidiary of Bajaj Finserv, is one of India's largest and
+              most diversified non-banking financial companies (NBFCs).
+            </p>
+            <p class="text-muted">
+              Headquartered in Pune, Maharashtra, the company offers a comprehensive suite of
+              financial products including consumer durable loans, personal loans, business loans,
+              home loans, gold loans, two-wheeler loans, and fixed deposits. Bajaj Finance serves
+              millions of customers across India through its extensive network of branches and
+              digital platforms, partnering with leading retailers and manufacturers to make
+              financing accessible and convenient.
+            </p>
+            <div class="row g-3 mt-2">
+              <div class="col-sm-6">
+                <div class="about-feature">
+                  <i class="bi bi-check-circle-fill"></i>
+                  <span>Part of the Bajaj Group</span>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="about-feature">
+                  <i class="bi bi-check-circle-fill"></i>
+                  <span>Listed on NSE &amp; BSE</span>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="about-feature">
+                  <i class="bi bi-check-circle-fill"></i>
+                  <span>AAA/Stable Credit Rating</span>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="about-feature">
+                  <i class="bi bi-check-circle-fill"></i>
+                  <span>Digital Lending Platform</span>
+                </div>
+              </div>
+            </div>
+            <a href="#products" class="btn btn-primary-custom mt-4">
+              Discover Our Products <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Products Section ===== -->
+    <section id="products" class="section products-section">
+      <div class="container">
+        <div class="text-center section-header" data-animate="fade-up">
+          <span class="section-label">Our Products</span>
+          <h2 class="section-title">Financial Solutions for Every Need</h2>
+          <p class="section-subtitle">
+            From personal expenses to business growth, we offer a diverse range of lending and
+            investment products designed to meet your financial goals.
+          </p>
+        </div>
+        <div class="row g-4 mt-3">
+          <!-- Personal Loan -->
+          <div class="col-md-6 col-lg-4" data-animate="fade-up">
+            <div class="card product-card h-100">
+              <div class="product-card-img-wrapper">
+                <img
+                  src="https://images.pexels.com/photos/6266627/pexels-photo-6266627.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+                  class="card-img-top product-card-img"
+                  alt="Personal loans"
+                  loading="lazy"
+                />
+                <div class="product-card-overlay"></div>
+                <div class="product-card-icon">
+                  <i class="bi bi-cash-coin"></i>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h5 class="product-card-title">Personal Loan</h5>
+                <p class="product-card-text">
+                  Meet your personal financial needs — from weddings to travel to medical expenses —
+                  with unsecured personal loans offering flexible repayment options and a simple
+                  online application process.
+                </p>
+                <div class="product-card-tags mt-auto">
+                  <span class="tag">Unsecured</span>
+                  <span class="tag">Flexible Tenure</span>
+                  <span class="tag">Online Application</span>
+                </div>
+                <a href="#contact" class="btn btn-outline-custom mt-3">
+                  Learn More <i class="bi bi-arrow-right ms-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Consumer Durable Loan -->
+          <div class="col-md-6 col-lg-4" data-animate="fade-up" data-animate-delay="100">
+            <div class="card product-card h-100">
+              <div class="product-card-img-wrapper">
+                <img
+                  src="https://images.pexels.com/photos/19599329/pexels-photo-19599329.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+                  class="card-img-top product-card-img"
+                  alt="Consumer durable loans"
+                  loading="lazy"
+                />
+                <div class="product-card-overlay"></div>
+                <div class="product-card-icon">
+                  <i class="bi bi-tv"></i>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h5 class="product-card-title">Consumer Durable Loan</h5>
+                <p class="product-card-text">
+                  Bring home the latest electronics, appliances, and gadgets with easy EMI financing
+                  available at partner retail stores across India. Convert your purchases into
+                  affordable monthly instalments.
+                </p>
+                <div class="product-card-tags mt-auto">
+                  <span class="tag">No Cost EMI</span>
+                  <span class="tag">In-Store Finance</span>
+                  <span class="tag">Quick Approval</span>
+                </div>
+                <a href="#contact" class="btn btn-outline-custom mt-3">
+                  Learn More <i class="bi bi-arrow-right ms-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Business Loan -->
+          <div class="col-md-6 col-lg-4" data-animate="fade-up" data-animate-delay="200">
+            <div class="card product-card h-100">
+              <div class="product-card-img-wrapper">
+                <img
+                  src="https://images.pexels.com/photos/33503521/pexels-photo-33503521.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+                  class="card-img-top product-card-img"
+                  alt="Business loans"
+                  loading="lazy"
+                />
+                <div class="product-card-overlay"></div>
+                <div class="product-card-icon">
+                  <i class="bi bi-briefcase"></i>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h5 class="product-card-title">Business Loan</h5>
+                <p class="product-card-text">
+                  Fuel your business growth with tailored financing for working capital, equipment
+                  purchase, or expansion. Designed for SMEs, traders, and self-employed
+                  professionals with minimal documentation.
+                </p>
+                <div class="product-card-tags mt-auto">
+                  <span class="tag">Working Capital</span>
+                  <span class="tag">SME Focused</span>
+                  <span class="tag">Flexible Terms</span>
+                </div>
+                <a href="#contact" class="btn btn-outline-custom mt-3">
+                  Learn More <i class="bi bi-arrow-right ms-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Two-Wheeler Loan -->
+          <div class="col-md-6 col-lg-4" data-animate="fade-up">
+            <div class="card product-card h-100">
+              <div class="product-card-img-wrapper">
+                <img
+                  src="https://images.pexels.com/photos/8373456/pexels-photo-8373456.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+                  class="card-img-top product-card-img"
+                  alt="Two-wheeler loans"
+                  loading="lazy"
+                />
+                <div class="product-card-overlay"></div>
+                <div class="product-card-icon">
+                  <i class="bi bi-bicycle"></i>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h5 class="product-card-title">Two-Wheeler Loan</h5>
+                <p class="product-card-text">
+                  Ride home your favourite motorcycle or scooter with convenient two-wheeler
+                  financing. Enjoy attractive EMI plans, fast processing, and financing available
+                  at dealership outlets across India.
+                </p>
+                <div class="product-card-tags mt-auto">
+                  <span class="tag">Easy EMI</span>
+                  <span class="tag">Dealer Network</span>
+                  <span class="tag">Fast Processing</span>
+                </div>
+                <a href="#contact" class="btn btn-outline-custom mt-3">
+                  Learn More <i class="bi bi-arrow-right ms-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Gold Loan -->
+          <div class="col-md-6 col-lg-4" data-animate="fade-up" data-animate-delay="100">
+            <div class="card product-card h-100">
+              <div class="product-card-img-wrapper">
+                <img
+                  src="https://images.pexels.com/photos/8442429/pexels-photo-8442429.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+                  class="card-img-top product-card-img"
+                  alt="Gold loans"
+                  loading="lazy"
+                />
+                <div class="product-card-overlay"></div>
+                <div class="product-card-icon">
+                  <i class="bi bi-gem"></i>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h5 class="product-card-title">Gold Loan</h5>
+                <p class="product-card-text">
+                  Unlock the value of your gold with secure gold loans offering quick disbursal and
+                  competitive terms. Your gold is stored safely while you access funds for your
+                  immediate financial requirements.
+                </p>
+                <div class="product-card-tags mt-auto">
+                  <span class="tag">Quick Disbursal</span>
+                  <span class="tag">Secure Storage</span>
+                  <span class="tag">Flexible Repayment</span>
+                </div>
+                <a href="#contact" class="btn btn-outline-custom mt-3">
+                  Learn More <i class="bi bi-arrow-right ms-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Fixed Deposit -->
+          <div class="col-md-6 col-lg-4" data-animate="fade-up" data-animate-delay="200">
+            <div class="card product-card h-100">
+              <div class="product-card-img-wrapper">
+                <img
+                  src="https://images.pexels.com/photos/12956000/pexels-photo-12956000.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+                  class="card-img-top product-card-img"
+                  alt="Fixed deposits"
+                  loading="lazy"
+                />
+                <div class="product-card-overlay"></div>
+                <div class="product-card-icon">
+                  <i class="bi bi-bank"></i>
+                </div>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <h5 class="product-card-title">Fixed Deposit</h5>
+                <p class="product-card-text">
+                  Grow your savings with secure fixed deposits offering stable returns over flexible
+                  tenures. A reliable investment option backed by the financial strength and credit
+                  rating of Bajaj Finance Limited.
+                </p>
+                <div class="product-card-tags mt-auto">
+                  <span class="tag">Stable Returns</span>
+                  <span class="tag">Flexible Tenure</span>
+                  <span class="tag">AAA Rated</span>
+                </div>
+                <a href="#contact" class="btn btn-outline-custom mt-3">
+                  Learn More <i class="bi bi-arrow-right ms-1"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Why Choose Us Section ===== -->
+        <section class="hs" id="showcase"><div class="hs-pin"><h2 class="hs-title">Find the right fit</h2><div class="hs-track"><a class="hs-card" href="#products"><i class="bi bi-person-check"></i><h3>Personal Loan</h3><p>For the plans that matter to you.</p><span>Explore <i class="bi bi-arrow-right"></i></span></a><a class="hs-card" href="#products"><i class="bi bi-tv"></i><h3>Consumer Durable Loan</h3><p>Bring home appliances and electronics.</p><span>Explore <i class="bi bi-arrow-right"></i></span></a><a class="hs-card" href="#products"><i class="bi bi-shop"></i><h3>Business Loan</h3><p>Support the next step for your business.</p><span>Explore <i class="bi bi-arrow-right"></i></span></a><a class="hs-card" href="#products"><i class="bi bi-scooter"></i><h3>Two-Wheeler Loan</h3><p>Get moving on your own two wheels.</p><span>Explore <i class="bi bi-arrow-right"></i></span></a><a class="hs-card" href="#products"><i class="bi bi-gem"></i><h3>Gold Loan</h3><p>Secured financing against your gold.</p><span>Explore <i class="bi bi-arrow-right"></i></span></a><a class="hs-card" href="#products"><i class="bi bi-piggy-bank"></i><h3>Fixed Deposit</h3><p>Put your savings to work over time.</p><span>Explore <i class="bi bi-arrow-right"></i></span></a></div><div class="hs-bar"><i></i></div></div></section>
+
+    <section id="why-choose-us" class="section why-section">
+      <div class="container">
+        <div class="text-center section-header" data-animate="fade-up">
+          <span class="section-label">Why Choose Us</span>
+          <h2 class="section-title">The Bajaj Finance Advantage</h2>
+          <p class="section-subtitle">
+            Trusted by millions of customers across India, we combine financial expertise with
+            digital innovation to deliver a superior borrowing and investing experience.
+          </p>
+        </div>
+        <div class="row g-4 mt-3">
+          <div class="col-md-6 col-lg-4" data-animate="fade-up">
+            <div class="feature-card h-100">
+              <div class="feature-icon">
+                <i class="bi bi-lightning-charge"></i>
+              </div>
+              <h5 class="feature-title">Fast &amp; Digital Process</h5>
+              <p class="feature-text">
+                Apply online with minimal documentation and track your application digitally. Our
+                technology-driven approach enables quick approvals and disbursals.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-animate="fade-up" data-animate-delay="100">
+            <div class="feature-card h-100">
+              <div class="feature-icon">
+                <i class="bi bi-shield-check"></i>
+              </div>
+              <h5 class="feature-title">Trusted &amp; Secure</h5>
+              <p class="feature-text">
+                As part of the renowned Bajaj Group, we bring decades of financial expertise and a
+                strong credit rating, giving you confidence and peace of mind.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-animate="fade-up" data-animate-delay="200">
+            <div class="feature-card h-100">
+              <div class="feature-icon">
+                <i class="bi bi-grid-3x3-gap"></i>
+              </div>
+              <h5 class="feature-title">Diverse Product Range</h5>
+              <p class="feature-text">
+                From consumer durable loans to fixed deposits, our wide portfolio ensures you find
+                the right financial solution for every stage of life and business.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-animate="fade-up">
+            <div class="feature-card h-100">
+              <div class="feature-icon">
+                <i class="bi bi-geo-alt"></i>
+              </div>
+              <h5 class="feature-title">Pan-India Presence</h5>
+              <p class="feature-text">
+                With an extensive network of branches and retail partner locations across the
+                country, we serve customers in urban and rural India alike.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-animate="fade-up" data-animate-delay="100">
+            <div class="feature-card h-100">
+              <div class="feature-icon">
+                <i class="bi bi-hand-thumbs-up"></i>
+              </div>
+              <h5 class="feature-title">Customer-First Approach</h5>
+              <p class="feature-text">
+                Transparent terms, dedicated customer service, and user-friendly digital tools make
+                managing your loans and investments simple and convenient.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4" data-animate="fade-up" data-animate-delay="200">
+            <div class="feature-card h-100">
+              <div class="feature-icon">
+                <i class="bi bi-arrow-repeat"></i>
+              </div>
+              <h5 class="feature-title">Flexible Repayment Options</h5>
+              <p class="feature-text">
+                Choose from a range of EMI plans and tenures that suit your budget. Our flexible
+                repayment structures are designed to make borrowing stress-free.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Stats Section ===== -->
+    <section class="stats-section">
+      <div class="stats-overlay"></div>
+      <div class="container position-relative">
+        <div class="row g-4 text-center">
+          <div class="col-6 col-lg-3" data-animate="fade-up">
+            <div class="stat-item">
+              <div class="stat-icon"><i class="bi bi-building"></i></div>
+              <div class="stat-number" data-counter="35">0</div>
+              <div class="stat-label">Years of Experience</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3" data-animate="fade-up" data-animate-delay="100">
+            <div class="stat-item">
+              <div class="stat-icon"><i class="bi bi-globe"></i></div>
+              <div class="stat-number" data-counter="1400" data-suffix="+">0</div>
+              <div class="stat-label">Branches Across India</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3" data-animate="fade-up" data-animate-delay="200">
+            <div class="stat-item">
+              <div class="stat-icon"><i class="bi bi-people"></i></div>
+              <div class="stat-number" data-counter="80000000" data-format="cr">0</div>
+              <div class="stat-label">Customers Served</div>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3" data-animate="fade-up" data-animate-delay="300">
+            <div class="stat-item">
+              <div class="stat-icon"><i class="bi bi-star"></i></div>
+              <div class="stat-number">AAA</div>
+              <div class="stat-label">Credit Rating</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact Section ===== -->
+        <section id="emi" class="section emi-section"><div class="container"><div class="row g-5 align-items-center">
+      <div class="col-lg-6" data-animate="fade-right"><span class="section-label">Plan ahead</span><h2 class="section-title">EMI calculator</h2>
+        <p class="section-lead">An illustration only. The interest rate is whatever you type, and this is not an offer or a quote.</p>
+        <label class="form-label d-flex justify-content-between mt-3" for="ea">Loan amount <b id="eaV"></b></label><input type="range" class="form-range" id="ea" min="50000" max="5000000" step="10000" value="500000">
+        <label class="form-label d-flex justify-content-between mt-3" for="er">Interest rate per year <b id="erV"></b></label><input type="range" class="form-range" id="er" min="1" max="30" step="0.25" value="10">
+        <label class="form-label d-flex justify-content-between mt-3" for="et">Tenure <b id="etV"></b></label><input type="range" class="form-range" id="et" min="1" max="30" step="1" value="5"></div>
+      <div class="col-lg-6" data-animate="zoom-in"><div class="emi-card"><div class="donut"><svg viewBox="0 0 120 120"><circle class="d0" cx="60" cy="60" r="48"/><circle class="d1" id="dP" cx="60" cy="60" r="48"/></svg><div><small>Monthly EMI</small><b id="emiV">₹0</b></div></div>
+        <div class="legend"><span><i class="k1"></i>Principal</span><span><i class="k0"></i>Interest <b id="intV">₹0</b></span><span>Total <b id="totV">₹0</b></span></div></div></div>
+    </div></div></section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-6" data-animate="fade-right">
+            <span class="section-label">Contact Us</span>
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="section-lead">
+              Have a question about our products or want to learn more? Reach out to us and our team
+              will be happy to assist you.
+            </p>
+            <div class="contact-info mt-4">
+              <div class="contact-info-item">
+                <div class="contact-info-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                <div>
+                  <h6>Registered Office</h6>
+                  <p>Bajaj Finance Limited, Pune, Maharashtra, India</p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-info-icon"><i class="bi bi-telephone-fill"></i></div>
+                <div>
+                  <h6>Customer Care</h6>
+                  <p>+91 20 3957 4150 (For demonstration purposes)</p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-info-icon"><i class="bi bi-envelope-fill"></i></div>
+                <div>
+                  <h6>Email</h6>
+                  <p>info@bajajfinance.example.com (For demonstration purposes)</p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-info-icon"><i class="bi bi-clock-fill"></i></div>
+                <div>
+                  <h6>Support Hours</h6>
+                  <p>Monday – Saturday, 9:00 AM – 7:00 PM IST</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-animate="fade-left">
+            <div class="contact-form-wrapper">
+              <h4 class="contact-form-title">Send Us a Message</h4>
+              <form id="contactForm" class="contact-form" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="name" class="form-label">Full Name</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="name"
+                      name="name"
+                      placeholder="Your name"
+                      required
+                    />
+                    <div class="invalid-feedback">Please enter your name.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">Email Address</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="email"
+                      name="email"
+                      placeholder="you@example.com"
+                      required
+                    />
+                    <div class="invalid-feedback">Please enter a valid email.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="phone" class="form-label">Phone Number</label>
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="phone"
+                      name="phone"
+                      placeholder="+91 98765 43210"
+                    />
+                  </div>
+                  <div class="col-12">
+                    <label for="product" class="form-label">Product of Interest</label>
+                    <select class="form-select" id="product" name="product">
+                      <option value="" selected disabled>Select a product</option>
+                      <option value="personal-loan">Personal Loan</option>
+                      <option value="consumer-durable-loan">Consumer Durable Loan</option>
+                      <option value="business-loan">Business Loan</option>
+                      <option value="two-wheeler-loan">Two-Wheeler Loan</option>
+                      <option value="gold-loan">Gold Loan</option>
+                      <option value="fixed-deposit">Fixed Deposit</option>
+                      <option value="other">Other</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea
+                      class="form-control"
+                      id="message"
+                      name="message"
+                      rows="4"
+                      placeholder="Tell us how we can help you..."
+                      required
+                    ></textarea>
+                    <div class="invalid-feedback">Please enter a message.</div>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-primary-custom btn-lg w-100">
+                      Send Message <i class="bi bi-send ms-1"></i>
+                    </button>
+                  </div>
+                </div>
+              </form>
+              <div id="formSuccess" class="form-success" hidden>
+                <i class="bi bi-check-circle-fill"></i>
+                <h5>Thank you for reaching out!</h5>
+                <p>This is a demonstration form. In a real application, your message would be sent
+                to our team and we would respond shortly.</p>
+                <button type="button" class="btn btn-outline-custom" id="resetFormBtn">
+                  Send Another Message
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="footer-brand d-flex align-items-center mb-3">
+              <span class="brand-logo me-2">
+                <i class="bi bi-building-fill"></i>
+              </span>
+              <span class="brand-text text-white">Bajaj <span class="brand-accent">Finance</span></span>
+            </div>
+            <p class="footer-text">
+              One of India's leading and most diversified non-banking financial companies, offering
+              a wide range of lending and investment products to customers across the country.
+            </p>
+            <div class="footer-social">
+              <a href="#home" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+              <a href="#home" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+              <a href="#home" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="#home" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+              <a href="#home" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-6 col-6">
+            <h6 class="footer-heading">Quick Links</h6>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#products">Products</a></li>
+              <li><a href="#why-choose-us">Why Choose Us</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 col-6">
+            <h6 class="footer-heading">Products</h6>
+            <ul class="footer-links">
+              <li><a href="#products">Personal Loan</a></li>
+              <li><a href="#products">Consumer Durable Loan</a></li>
+              <li><a href="#products">Business Loan</a></li>
+              <li><a href="#products">Two-Wheeler Loan</a></li>
+              <li><a href="#products">Gold Loan</a></li>
+              <li><a href="#products">Fixed Deposit</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h6 class="footer-heading">Contact</h6>
+            <ul class="footer-links">
+              <li><i class="bi bi-geo-alt me-2"></i>Pune, Maharashtra, India</li>
+              <li><i class="bi bi-telephone me-2"></i>+91 20 3957 4150</li>
+              <li><i class="bi bi-envelope me-2"></i>info@bajajfinance.example.com</li>
+              <li><i class="bi bi-clock me-2"></i>Mon–Sat, 9 AM – 7 PM IST</li>
+            </ul>
+          </div>
+        </div>
+        <hr class="footer-divider" />
+        <div class="footer-bottom">
+          <p class="footer-disclaimer">
+            This is an educational and portfolio project and is not an official Bajaj Finance
+            website. Company information is based on publicly available sources. No financial rates,
+            product eligibility, or guarantees are promised. Contact details shown are for
+            demonstration purposes only.
+          </p>
+          <p class="footer-copy">
+            &copy; 2026 Bajaj Finance Portfolio Project. For educational use only.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+      <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+    <script src="js/animations.js"></script>
+  </body>
+</html>
